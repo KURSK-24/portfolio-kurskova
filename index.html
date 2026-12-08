@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Елена Курскова - Контент-маркетолог, SMM-стратег</title>
+<meta name="description" content="Портфолио и резюме контент-маркетолога и SMM-стратега Елены Курсковой: кейсы с цифрами, живые автоворонки и интерактивные лид-магниты, AI-система производства контента.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap">
+<style>
+:root{
+  --paper:#f7f4ee;
+  --paper-2:#efeae0;
+  --card:#ffffff;
+  --ink:#141311;
+  --muted:#5c5852;
+  --line:#ded7ca;
+  --dark:#141311;
+  --dark-2:#1e1c19;
+  --dark-line:#2f2b26;
+  --dark-muted:#a9a297;
+  --accent:#c84127;
+  --accent-hover:#a9341d;
+  --accent-soft:#fbeae6;
+  --ok:#1e6b45;
+  --ok-soft:#e6f4ec;
+  --display:"Playfair Display",Georgia,serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:400 16px/1.6 var(--body);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.12;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,4vw)}
+
+/* Sticky navigation */
+.nav{
+  position:sticky;top:0;z-index:20;
+  background:rgba(247,244,238,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{
+  max-width:1120px;margin:0 auto;
+  padding:10px max(16px,4vw);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.brand{
+  font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;
+  white-space:nowrap;text-decoration:none;display:flex;align-items:center;gap:8px;
+}
+.brand i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{
+  display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;
+}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{
+  flex:none;text-decoration:none;font-size:13.5px;font-weight:600;
+  padding:7px 12px;border-radius:999px;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--paper-2);color:var(--ink)}
+.nav-actions{display:flex;gap:8px;flex:none}
+.btn-print{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font:700 13px var(--body);padding:8px 13px;border-radius:999px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:border-color .2s,transform .2s;
+  white-space:nowrap;
+}
+.btn-print:hover{border-color:var(--ink);transform:translateY(-1px)}
+@media(max-width:720px){
+  .brand span{display:none}
+  .btn-print span{display:none}
+}
+
+/* Hero */
+.hero{padding:clamp(28px,5vw,60px) 0 clamp(32px,5vw,56px);border-bottom:1px solid var(--line)}
+.hero-grid{
+  display:grid;grid-template-columns:1.22fr .88fr;gap:clamp(24px,4vw,52px);align-items:center;
+}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}}
+.role-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent-soft);color:var(--accent);
+  font-weight:800;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;
+  padding:7px 14px;border-radius:999px;margin-bottom:18px;
+}
+.role-pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-family:var(--display);font-weight:800;
+  font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;margin-bottom:16px;
+}
+.hero h1 em{font-style:italic;color:var(--accent);font-weight:700}
+.hero-lead{
+  font-size:clamp(16.5px,1.9vw,19.5px);color:var(--muted);max-width:56ch;margin-bottom:24px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  text-decoration:none;font:700 15px var(--body);
+  padding:14px 24px;border-radius:12px;cursor:pointer;border:0;
+  transition:transform .2s var(--ease),background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px -10px rgba(200,65,39,.65)}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+
+.meta-row{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+  padding-top:20px;border-top:1px solid var(--line);
+}
+@media(max-width:560px){.meta-row{grid-template-columns:1fr}}
+.meta-item small{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.meta-item b{display:block;font-size:14.5px;font-weight:700;margin-top:2px}
+
+/* Portrait card */
+.portrait-wrap{position:relative;max-width:420px;width:100%;justify-self:center}
+.portrait-card{
+  position:relative;border-radius:26px;overflow:hidden;
+  background:#fff;border:1px solid var(--line);
+  box-shadow:0 24px 50px -24px rgba(20,19,17,.28);
+}
+.portrait-card img{
+  width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:center top;
+}
+.portrait-caption{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  background:rgba(20,19,17,.9);color:#fff;
+  backdrop-filter:blur(8px);
+  border-radius:16px;padding:12px 14px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.portrait-caption b{display:block;font-size:15px}
+.portrait-caption span{display:block;font-size:12.5px;color:#d6d0c6}
+.portrait-tag{
+  background:var(--accent);color:#fff;font-size:12px;font-weight:800;
+  padding:5px 10px;border-radius:999px;white-space:nowrap;
+}
+
+/* Numbers bar */
+.stats-strip{
+  margin-top:32px;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+}
+@media(max-width:860px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.stats-strip{grid-template-columns:1fr}}
+.stat-box{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:18px 20px;display:flex;flex-direction:column;gap:4px;
+}
+.stat-box b{
+  font-family:var(--display);font-size:clamp(28px,3.2vw,36px);font-weight:800;
+  color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.05;
+}
+.stat-box b span{color:var(--accent)}
+.stat-box small{font-size:13.5px;color:var(--muted);line-height:1.35}
+
+/* Sections */
+.sec{padding:clamp(44px,6vw,76px) 0}
+.sec-dark{background:var(--dark);color:#f4f0e8}
+.sec-alt{background:var(--paper-2)}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;max-width:740px}
+.eyebrow{
+  font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);
+}
+.sec-dark .eyebrow{color:#f08873}
+.sec-head h2{font-family:var(--display);font-size:clamp(28px,4vw,42px);font-weight:800}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.sec-dark .sec-head p{color:var(--dark-muted)}
+
+/* Case cards */
+.cases-list{display:flex;flex-direction:column;gap:24px}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:20px;
+}
+.case-top{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;
+  padding-bottom:16px;border-bottom:1px solid var(--line);
+}
+.case-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.badge{
+  font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;
+  background:var(--paper-2);color:var(--ink);
+}
+.badge.hi{background:var(--accent-soft);color:var(--accent)}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}
+.case-top h3{font-size:clamp(20px,2.4vw,26px);font-weight:800}
+.case-client{font-size:13.5px;color:var(--muted);margin-top:4px}
+
+.case-kpis{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;
+}
+.kpi{
+  background:var(--paper);border-radius:14px;padding:12px 14px;
+}
+.kpi b{
+  display:block;font-size:20px;font-weight:800;color:var(--ink);
+  font-variant-numeric:tabular-nums;line-height:1.15;
+}
+.kpi span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.3}
+
+.case-body{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+}
+@media(max-width:780px){.case-body{grid-template-columns:1fr}}
+.case-col{
+  background:var(--paper);border-radius:16px;padding:16px 18px;
+}
+.case-col h4{
+  font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;
+  color:var(--accent);margin-bottom:8px;
+}
+.case-col p,.case-col li{font-size:14.5px;line-height:1.5;color:var(--ink)}
+.case-col ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+
+/* Proof gallery inside case */
+.gallery{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;
+}
+.shot{
+  margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  background:var(--paper);cursor:zoom-in;display:flex;flex-direction:column;
+  transition:transform .2s var(--ease),box-shadow .2s;
+}
+.shot:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(0,0,0,.28)}
+.shot-img{
+  aspect-ratio:4/5;overflow:hidden;background:#e8e3d9;position:relative;
+}
+.shot-img.wide{aspect-ratio:16/11}
+.shot img{
+  width:100%;height:100%;object-fit:cover;object-position:top center;
+}
+.shot figcaption{
+  padding:10px 12px;font-size:12.5px;color:var(--muted);line-height:1.35;background:var(--card);
+}
+.shot figcaption b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+
+/* Compact 2-column mini cases */
+.cases-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:780px){.cases-two{grid-template-columns:1fr}}
+.cases-two .case-body{grid-template-columns:1fr}
+
+/* Live interactive demos */
+.demos-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+}
+@media(max-width:900px){.demos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.demos-grid{grid-template-columns:1fr}}
+.demo{
+  background:var(--dark-2);border:1px solid var(--dark-line);border-radius:20px;
+  padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;
+  text-decoration:none;transition:border-color .2s,transform .2s var(--ease);
+}
+.demo:hover{border-color:#f08873;transform:translateY(-3px)}
+.demo-top{display:flex;flex-direction:column;gap:8px}
+.demo-niche{
+  align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:rgba(200,65,39,.2);color:#ff9e8b;
+}
+.demo h3{font-size:18px;font-weight:700;color:#fff}
+.demo p{font-size:13.5px;color:var(--dark-muted);line-height:1.45}
+.demo-link{
+  display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:#ff9e8b;
+}
+
+/* Funnel strip */
+.funnel-strip{
+  margin-top:28px;background:var(--dark-2);border:1px solid var(--dark-line);
+  border-radius:22px;padding:22px;display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:center;
+}
+@media(max-width:820px){.funnel-strip{grid-template-columns:1fr}}
+.funnel-steps{display:flex;flex-direction:column;gap:8px}
+.f-step{
+  display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;
+  padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
+}
+.f-step em{
+  width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;
+}
+.f-step b{display:block;font-size:14.5px;color:#fff}
+.f-step span{display:block;font-size:12.5px;color:var(--dark-muted)}
+.funnel-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.funnel-shots{grid-template-columns:1fr 1fr}}
+.funnel-shots .shot{border-color:var(--dark-line);background:#12110f}
+.funnel-shots .shot figcaption{background:var(--dark-2);color:var(--dark-muted)}
+.funnel-shots .shot figcaption b{color:#fff}
+
+/* System / Value grid */
+.sys-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+}
+@media(max-width:860px){.sys-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sys-grid{grid-template-columns:1fr}}
+.sys-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.sys-num{
+  font-family:var(--display);font-size:28px;font-weight:800;color:var(--accent);line-height:1;
+}
+.sys-card h3{font-size:17.5px;font-weight:800}
+.sys-card p{font-size:14.5px;color:var(--muted);line-height:1.5}
+
+/* Skills matrix */
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.skills-grid{grid-template-columns:1fr}}
+.skill-box{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.skill-box h3{font-size:18px;font-weight:800;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{
+  font-size:13px;font-weight:600;padding:6px 11px;border-radius:10px;
+  background:var(--paper);border:1px solid var(--line);color:var(--ink);
+}
+.chips span.core{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:700}
+
+/* Experience & Background */
+.bio-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+@media(max-width:820px){.bio-grid{grid-template-columns:1fr}}
+.timeline{display:flex;flex-direction:column;gap:14px}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;
+  display:grid;grid-template-columns:110px 1fr;gap:14px;
+}
+@media(max-width:520px){.tl-item{grid-template-columns:1fr;gap:6px}}
+.tl-date{font-size:13px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.tl-item h3{font-size:16.5px;font-weight:800;margin-bottom:4px}
+.tl-item p{font-size:14px;color:var(--muted);line-height:1.45}
+
+.trust-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;
+  display:flex;flex-direction:column;gap:14px;
+}
+.trust-card h3{font-size:19px;font-weight:800}
+.trust-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:9px;font-size:14.5px;color:var(--ink)}
+.trust-note{
+  background:var(--paper-2);border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--muted);
+}
+
+/* Footer / Contact */
+.contact-box{
+  background:var(--dark);color:#fff;border-radius:28px;
+  padding:clamp(28px,4vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+}
+@media(max-width:780px){.contact-box{grid-template-columns:1fr}}
+.contact-box h2{font-family:var(--display);font-size:clamp(26px,3.8vw,40px);margin-bottom:10px}
+.contact-box p{color:var(--dark-muted);font-size:16px;max-width:52ch}
+.contact-actions{display:flex;flex-direction:column;gap:10px}
+.contact-pill{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  background:var(--dark-2);border:1px solid var(--dark-line);border-radius:14px;
+  padding:14px 18px;text-decoration:none;color:#fff;font-weight:700;font-size:15px;
+  transition:border-color .2s,transform .2s;
+}
+.contact-pill:hover{border-color:var(--accent);transform:translateY(-2px)}
+.contact-pill small{display:block;font-weight:500;font-size:12.5px;color:var(--dark-muted)}
+.foot{padding:26px 0 42px;text-align:center;font-size:13px;color:var(--muted)}
+
+/* Lightbox */
+.lb{
+  position:fixed;inset:0;z-index:100;background:rgba(15,14,12,.88);
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.lb.open{display:flex}
+.lb-in{
+  max-width:920px;width:100%;max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:12px;
+}
+.lb-in img{
+  max-height:80vh;max-width:100%;width:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5);
+}
+.lb-cap{color:#f4f0e8;font-size:14px;text-align:center;max-width:64ch}
+.lb-close{
+  position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.25);background:rgba(20,19,17,.8);color:#fff;
+  font-size:22px;cursor:pointer;display:grid;place-items:center;
+}
+
+/* Reveal animation */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+/* Print to PDF styling */
+@media print{
+  @page{margin:12mm}
+  body{background:#fff;color:#111;font-size:12px;line-height:1.45}
+  .nav,.hero-cta,.btn-print,.lb,.gallery,.funnel-strip{display:none!important}
+  .sec,.hero{padding:14px 0;border:0}
+  .sec-dark{background:#fff;color:#111}
+  .sec-dark .sec-head p,.demo p{color:#444}
+  .demo{background:#f7f7f7;border:1px solid #ddd;color:#111}
+  .demo h3,.demo-link{color:#111}
+  .case,.stat-box,.sys-card,.skill-box,.tl-item,.trust-card,.contact-box{
+    break-inside:avoid;box-shadow:none;border:1px solid #ddd;background:#fff;color:#111;
+  }
+  .contact-box p,.contact-pill small{color:#444}
+  .contact-pill{background:#f7f7f7;color:#111;border:1px solid #ddd}
+  .rv{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Навигация по портфолио">
+  <div class="nav-in">
+    <a class="brand" href="#top"><i></i><span>Елена Курскова</span></a>
+    <div class="nav-links">
+      <a href="#cases">Кейсы</a>
+      <a href="#demos">Живые воронки</a>
+      <a href="#system">Как работаю</a>
+      <a href="#skills">Навыки</a>
+      <a href="#experience">Опыт</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-print" type="button" onclick="window.print()" title="Сохранить как PDF">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <span>PDF / Печать</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="role-pill">Резюме и портфолио · Контент-маркетолог / SMM-стратег</div>
+        <h1>Елена Курскова: контент, который работает как <em>воронка продаж</em></h1>
+        <p class="hero-lead">Более 6 лет выстраиваю продвижение и контент-маркетинг для экспертов, онлайн-школ и сервисных проектов. Соединяю редактуру и виральные форматы с чат-ботами, интерактивными лид-магнитами и сквозной аналитикой.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cases">Смотреть кейсы и цифры</a>
+          <a class="btn btn-ghost" href="#demos">Открыть живые воронки</a>
+        </div>
+        <div class="meta-row">
+          <div class="meta-item"><small>Опыт</small><b>6+ лет в маркетинге</b></div>
+          <div class="meta-item"><small>Площадки</small><b>Telegram, IG, VK, Threads, YT</b></div>
+          <div class="meta-item"><small>Формат</small><b>Удалённо · штат или проект</b></div>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <figure class="portrait-card">
+          <img src="img/elena.jpg" alt="Елена Курскова - контент-маркетолог и SMM-стратег">
+          <figcaption class="portrait-caption">
+            <div>
+              <b>Елена Курскова</b>
+              <span>Контент-маркетинг · SMM · Автоворонки</span>
+            </div>
+            <div class="portrait-tag">AI + Редактура</div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="stats-strip rv">
+      <div class="stat-box">
+        <b>140 <span>→ 3 477</span></b>
+        <small>Подписчиков в Instagram без рекламного бюджета через faceless Reels и кодовые слова</small>
+      </div>
+      <div class="stat-box">
+        <b>1,88 <span>млн</span></b>
+        <small>Просмотров контента за 30 дней в проекте онлайн-школы (ролики до 566 тыс.+ охвата)</small>
+      </div>
+      <div class="stat-box">
+        <b>+78<span>%</span></b>
+        <small>Рост реакций и +38% просмотров постов после пересборки рубрикатора и воронки</small>
+      </div>
+      <div class="stat-box">
+        <b>1,2 <span>млн ₽</span></b>
+        <small>Продаж на тёплую базу за лето в запуске Telegram-канала с нуля (психология, NDA)</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Подтверждённые результаты</div>
+      <h2>Кейсы: задача, механика и проверенные цифры</h2>
+      <p>Не приписываю себе чужие продажи и не смешиваю гипотезы с фактами. Ниже - проекты из реальной практики со скриншотами статистики, отчётов и собранных воронок.</p>
+    </div>
+
+    <div class="cases-list">
+
+      <!-- CASE 1 -->
+      <article class="case rv">
+        <div class="case-top">
+          <div>
+            <div class="case-badges">
+              <span class="badge hi">Органический трафик без бюджета</span>
+              <span class="badge">Instagram Reels → Кодовые слова → Telegram-бот</span>
+            </div>
+            <h3>Рост блога с 140 до 3 477 подписчиков и автоворонка заявок без таргета</h3>
+            <p class="case-client">Ниша: обучение и консультации в хорарной астрологии · Площадки: Instagram + Telegram</p>
+          </div>
+        </div>
+
+        <div class="case-kpis">
+          <div class="kpi"><b>140 → 3 477</b><span>Подписчиков в Instagram без затрат на рекламу</span></div>
+          <div class="kpi"><b>323 тыс.</b><span>Просмотров на одном закреплённом ролике (и 106К / 47,3К)</span></div>
+          <div class="kpi"><b>300-750</b><span>Кодовых слов в воронку с одного удачного ролика</span></div>
+          <div class="kpi"><b>~900 / мес</b><span>Лидов в бота по кодовому слову за сентябрь</span></div>
+        </div>
+
+        <div class="case-body">
+          <div class="case-col">
+            <h4>Задача</h4>
+            <p>Привлечь новую целевую аудиторию и заявки на мини-продукты (990 ₽) и обучение без рекламного бюджета и без регулярной съёмки «говорящей головы».</p>
+          </div>
+          <div class="case-col">
+            <h4>Что сделала</h4>
+            <ul>
+              <li>Внедрила конвейер виральных faceless Reels по триггерным темам и анализу конкурентов</li>
+              <li>Увязала ролики с призывом на кодовое слово в комментариях и автоответом в директ</li>
+              <li>Связала директ с Telegram-ботом и разделением потоков: импульсные мини-продукты в IG, прогрев к курсам в TG</li>
+            </ul>
+          </div>
+          <div class="case-col">
+            <h4>Результат</h4>
+            <p>За 3 недели весеннего спринта: +1 500 подписчиков в IG и +250 в TG, 1 885 544 просмотра за 30 дней и продажи от 50 тыс. ₽ в неделю на автоворонке. Профиль продолжает расти органически (3 477 подписчиков на 12.11).</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot" data-cap="Профиль клиента на 12.11.2026: 3 477 подписчиков, закреплённые ролики 323 тыс., 106 тыс. и 47,3 тыс. просмотров, призыв на кодовое слово в шапке">
+            <div class="shot-img"><img src="img/case1-profil.jpg" alt="Скриншот профиля 3477 подписчиков и закреплённые рилс"></div>
+            <figcaption><b>Профиль: 3 477 подписчиков</b>Закреплённые Reels 323К, 106К, 47,3К</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Ролик на 323 тыс. просмотров: 2 000 лайков, 346 комментариев (кодовые слова в воронку), 76 репостов, 528 отправок">
+            <div class="shot-img"><img src="img/case1-rak.jpg" alt="Статистика рилс: 2000 лайков, 346 комментариев, 528 отправок"></div>
+            <figcaption><b>2 000 ♥ · 346 💬 · 528 ✈</b>Виральный ролик без лица, 323К просмотров</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Ролик-рекордсмен по сохранениям и кодовым словам: 3 442 лайка, 863 комментария, 1 492 отправки, 3 349 сохранений">
+            <div class="shot-img"><img src="img/case1-deva.jpg" alt="Статистика рилс: 3442 лайка, 863 комментария, 3349 сохранений"></div>
+            <figcaption><b>3 442 ♥ · 863 💬 · 3 349 🔖</b>Высокая доля сохранений и переходов в бот</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CASE 2 -->
+      <article class="case rv">
+        <div class="case-top">
+          <div>
+            <div class="case-badges">
+              <span class="badge hi">Контент-система + интерактивная воронка</span>
+              <span class="badge">Instagram + Telegram + Калькулятор + Автовыдача PDF</span>
+            </div>
+            <h3>486 604 просмотра за 30 дней, +78% реакций и калькулятор на 30 290 уникальных расчётов</h3>
+            <p class="case-client">Ниша: финансовый прогноз и консультации · Площадки: Instagram, Telegram, веб-приложение</p>
+          </div>
+        </div>
+
+        <div class="case-kpis">
+          <div class="kpi"><b>486 604</b><span>Просмотра в Instagram за 30 дней (+9% к прошлому периоду)</span></div>
+          <div class="kpi"><b>111 139</b><span>Просмотров за 7 дней (98,9% трафика дали Reels)</span></div>
+          <div class="kpi"><b>+38% / +78%</b><span>Рост просмотров и реакций в Telegram по сквозной аналитике</span></div>
+          <div class="kpi"><b>30 290</b><span>Уникальных персональных расчётов в лид-магните (0 ₽ за запрос)</span></div>
+        </div>
+
+        <div class="case-body">
+          <div class="case-col">
+            <h4>Задача</h4>
+            <p>Уйти от хаотичных постов и просадок охвата к системному привлечению новой аудитории, упаковке мини-продуктов и автоматической выдаче персональных разборов.</p>
+          </div>
+          <div class="case-col">
+            <h4>Что сделала</h4>
+            <ul>
+              <li>Провела аудит рынка по аномальным публикациям конкурентов (рост к медиане x3-x37)</li>
+              <li>Собрала единый визуал для серийных каруселей и ленивых Reels</li>
+              <li>Внедрила интерактивный калькулятор как лид-магнит с автовыдачей, плюс регулярные отчёты по шагам воронки и Яндекс Метрике</li>
+            </ul>
+          </div>
+          <div class="case-col">
+            <h4>Результат</h4>
+            <p>16 220 просмотров в день и 12 336 реакций за 30 дней, продажа на 22 950 ₽ с одного поста в Telegram. Калькулятор выдаёт уникальные разборы по дате рождения без затрат на API.</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot" data-cap="Отчёт клиенту по результатам 30 дней в Instagram: 486 604 просмотра, 16 220 в день (+9%), 12 336 реакций">
+            <div class="shot-img wide"><img src="img/case2-otchet.jpg" alt="Отчёт аналитики за 30 дней: 486 604 просмотра"></div>
+            <figcaption><b>Отчёт за 30 дней</b>486 604 просмотра · 12 336 реакций</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Панель статистики за 7 дней: 111 139 просмотров, 98,9% охвата приходится на Reels">
+            <div class="shot-img wide"><img src="img/case2-panel.jpg" alt="Статистика аккаунта за 7 дней: 111 139 просмотров"></div>
+            <figcaption><b>Срез за 7 дней</b>111 139 просмотров · 98,9% с Reels</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Разбор рынка конкурентов по коэффициентам превышения медианы (x3 - x37) перед постановкой рубрик">
+            <div class="shot-img wide"><img src="img/case2-rynok.jpg" alt="Конкурентный ресёрч с кратностью роста"></div>
+            <figcaption><b>Конкурентный анализ</b>Отбор тем по кратности охвата x3-x37</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Производственный поток серийных каруселей в единой визуальной системе для клиента">
+            <div class="shot-img"><img src="img/case2-karuseli.jpg" alt="Серия каруселей в едином стиле"></div>
+            <figcaption><b>Серийные карусели</b>Единый дизайн-шаблон под охват и сохранения</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CASES 3 & 4 -->
+      <div class="cases-two">
+        <article class="case rv">
+          <div class="case-top">
+            <div>
+              <div class="case-badges">
+                <span class="badge ok">Продажи на микробазе</span>
+                <span class="badge">Упаковка + прогрев</span>
+              </div>
+              <h3>240 000 ₽ за 1 месяц при базе 124 подписчика</h3>
+              <p class="case-client">Ниша: энергопрактики · Старт: 124 подписчика, 0 продаж</p>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Что сделала</h4>
+              <p>Помогла сформулировать и упаковать продукт на высокий чек (60 000 ₽), выстроить логику выхода к своей аудитории и провести продажи через основной канал коммуникации без вложений в трафик.</p>
+            </div>
+            <div class="case-col">
+              <h4>Результат</h4>
+              <p>4 продажи на чек 60 000 ₽, итого 240 000 ₽ за месяц на маленькой, но качественно прогретой базе.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case rv">
+          <div class="case-top">
+            <div>
+              <div class="case-badges">
+                <span class="badge ok">Запуск с нуля · NDA</span>
+                <span class="badge">Telegram + позиционирование</span>
+              </div>
+              <h3>Telegram-канал с нуля до 1,2 млн ₽ продаж за лето</h3>
+              <p class="case-client">Ниша: психология · Старт: канала не было, разовые сессии по 3 000 ₽</p>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Что сделала</h4>
+              <p>Создала и упаковала Telegram-канал с нуля, пересобрала позиционирование с разовых дешёвых консультаций в персональную программу, выстроила регулярный прогревающий контент на тёплую базу.</p>
+            </div>
+            <div class="case-col">
+              <h4>Результат</h4>
+              <p>Канал вырос с 0 до 350 подписчиков, суммарные продажи за лето составили 1 200 000 ₽, эксперт перешёл на продукт с чеком 250 000 ₽.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="demos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Можно открыть и протестировать прямо сейчас</div>
+      <h2>Живые автоворонки и интерактивные лид-магниты</h2>
+      <p>Моё главное отличие от классического SMM-специалиста: я не ограничиваюсь постами и PDF-файлами. Сама проектирую и собираю интерактивные тесты, калькуляторы и посадочные страницы под любую нишу - они дают в разы выше конверсию в подписку и заявку.</p>
+    </div>
+
+    <div class="demos-grid rv">
+      <a class="demo" href="https://kursk-24.github.io/diagnostika-krug/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">Маркетинг и бизнес</span>
+          <h3>Диагностика системы продаж «Круг»</h3>
+          <p>31 вопрос по 8 блокам бизнеса с мгновенной оценкой слабых мест воронки и выводом результата на экран.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+
+      <a class="demo" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">Психология и клуб</span>
+          <h3>Тест-воронка с переходом к оплате в клуб</h3>
+          <p>Интерактивный тест, разбор по баллам, таймер спеццены и прямая интеграция оплаты через Продамус.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+
+      <a class="demo" href="https://kursk-24.github.io/sila-voli-test/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">Обучение и саморазвитие</span>
+          <h3>Тест-диагностика «Сила воли и цели»</h3>
+          <p>Лид-магнит для Telegram-воронки: прогрев через персональный результат и мягкий мостик в канал.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+
+      <a class="demo" href="https://kursk-24.github.io/test-zhelezo/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">Нутрициология и здоровье</span>
+          <h3>Экспресс-тест для клиники / нутрициолога</h3>
+          <p>Быстрая самодиагностика симптомов с расшифровкой и предложением мини-продукта на выходе.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+
+      <a class="demo" href="https://kursk-24.github.io/vahta-podmoskovie/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">HR и рекрутинг</span>
+          <h3>Калькулятор дохода для найма персонала</h3>
+          <p>Показывает кандидату реальный расчёт заработка за смену/вахту и переводит в отклик без лишних созвонов.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+
+      <a class="demo" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
+        <div class="demo-top">
+          <span class="demo-niche">Бьюти и онлайн-курсы</span>
+          <h3>Стратегия продвижения и 2 лид-магнита</h3>
+          <p>Готовый разбор воронки для ниши трихологии и обучения мастеров: цифры охватов, контент-ритм и тесты.</p>
+        </div>
+        <span class="demo-link">Открыть живую страницу →</span>
+      </a>
+    </div>
+
+    <div class="funnel-strip rv">
+      <div class="funnel-steps">
+        <div class="eyebrow" style="margin-bottom:4px">Как работает связка на практике</div>
+        <div class="f-step"><em>1</em><div><b>Охват в ленте</b><span>Reels или карусель с точным крючком из анализа конкурентов</span></div></div>
+        <div class="f-step"><em>2</em><div><b>Кодовое слово в комментариях</b><span>Триггер алгоритмов + автоответ в директ за секунду</span></div></div>
+        <div class="f-step"><em>3</em><div><b>Бот и интерактив</b><span>Перевод в Telegram-бот, тест/калькулятор и прогрев к покупке</span></div></div>
+        <div class="f-step"><em>4</em><div><b>Замер по Метрике</b><span>Конверсия каждого экрана: открытие, расчёт, клик в оплату</span></div></div>
+      </div>
+
+      <div class="funnel-shots">
+        <figure class="shot" data-cap="Шаг 1-2: кодовое слово под роликом и мгновенный автоответ в директ с приглашением в бот">
+          <div class="shot-img"><img src="img/funnel-komment.jpg" alt="Кодовое слово и автоответ в комментариях"></div>
+          <figcaption><b>1. Кодовое слово</b>Автоответ в директ</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Шаг 3: прогревающий старт в Telegram-боте и кнопка входа в интерактивный лид-магнит">
+          <div class="shot-img"><img src="img/funnel-bot.jpg" alt="Telegram-бот с кнопкой запуска"></div>
+          <figcaption><b>2. Telegram-бот</b>Доставка и прогрев</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Шаг 4: готовый пост в Telegram-канале с рейтингом и переводом к бесплатному подарку и продукту">
+          <div class="shot-img"><img src="img/funnel-tg.jpg" alt="Пост в Telegram-канале на 4116 подписчиков"></div>
+          <figcaption><b>3. Прогрев в TG</b>Перевод на продукт</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="system">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Процесс и преимущество для компании</div>
+      <h2>Как я работаю: AI-контент-завод под контролем редактора</h2>
+      <p>Построила собственную систему производства контента на базе ИИ и автоматизации. Это позволяет одному специалисту выдавать объём и аналитику мини-отдела маркетинга - без потери живого голоса бренда и фактической точности.</p>
+    </div>
+
+    <div class="sys-grid rv">
+      <div class="sys-card">
+        <div class="sys-num">01</div>
+        <h3>Ресёрч рынка, а не догадки</h3>
+        <p>Собираю реальные публикации конкурентов (Apify / парсинг), измеряю кратность залёта к медиане аккаунта и вытаскиваю формулы заголовков, которые уже доказали спрос.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sys-num">02</div>
+        <h3>Единый голос и фактура</h3>
+        <p>Оцифровываю Tone of Voice и распаковку продукта, убираю шаблонные ИИ-клише и длинные канцеляризмы. Все цифры, сроки и условия проверяются по источнику.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sys-num">03</div>
+        <h3>Мультиканальность из одной идеи</h3>
+        <p>Одну сильную тему превращаю в серию под разные площадки: пост в Telegram, карусель, короткое вертикальное видео (Reels / Shorts / VK Клипы) и статью.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sys-num">04</div>
+        <h3>Визуал и вертикальные видео</h3>
+        <p>Собираю сценарии и монтаж коротких роликов (в том числе faceless-форматы без участия спикера), оформляю серии каруселей и обложки по гайдам бренда.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sys-num">05</div>
+        <h3>Боты и интерактивные страницы</h3>
+        <p>Настраиваю связки BotHelp и ChatPlace, собираю веб-тесты и калькуляторы с передачей параметров и интеграцией оплаты без ожидания разработчиков неделями.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sys-num">06</div>
+        <h3>Прозрачная аналитика и отчёты</h3>
+        <p>Смотрю на метрики не только в лайках: фиксирую охват, дочитывания, входы в бот, конверсии экранов и стоимость результата, чтобы вовремя менять гипотезы.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Компетенции и стек</div>
+      <h2>Что беру на себя в команде</h2>
+      <p>Могу закрыть роль ведущего контент-маркетолога / SMM-стратега целиком или усилить конкретный контур: контент-система, Reels-трафик, Telegram и автоворонки.</p>
+    </div>
+
+    <div class="skills-grid rv">
+      <div class="skill-box">
+        <h3>Стратегия и аналитика</h3>
+        <div class="chips">
+          <span class="core">Контент-стратегия и CJM</span>
+          <span class="core">Анализ ЦА и лестница Ханта</span>
+          <span>Конкурентный ресёрч (outliers)</span>
+          <span>Позиционирование и офферы</span>
+          <span>Яндекс Метрика и UTM</span>
+          <span>Воронки и отчёты по KPI</span>
+          <span>Аудит посадочных страниц</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Контент и форматы</h3>
+        <div class="chips">
+          <span class="core">Telegram-каналы и прогревы</span>
+          <span class="core">Сценарии Reels / Shorts / Клипы</span>
+          <span class="core">Карусели и триггерные хуки</span>
+          <span>Сторителлинг и кейсы</span>
+          <span>Статьи и лонгриды (SEO / Дзен)</span>
+          <span>Сценарии эфиров и подкастов</span>
+          <span>Редактура и Tone of Voice</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Инструменты и автоматизация</h3>
+        <div class="chips">
+          <span class="core">AI-контент-завод (Claude / GPT)</span>
+          <span class="core">BotHelp и ChatPlace</span>
+          <span class="core">Вайбкодинг тестов и лендингов</span>
+          <span>HTML / CSS / JS, GitHub Pages</span>
+          <span>Продамус / приём оплат</span>
+          <span>Apify (парсинг трендов)</span>
+          <span>Базовый монтаж видео</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Опыт и бэкграунд</div>
+      <h2>Почему я мыслю бизнесом и выручкой, а не просто охватами</h2>
+    </div>
+
+    <div class="bio-grid rv">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">6+ лет</div>
+          <div>
+            <h3>Контент-маркетолог, SMM-стратег, архитектор воронок</h3>
+            <p>Запуск и ведение контент-маркетинга для онлайн-школ и экспертных проектов (психология, астрология, нутрициология, бьюти-обучение, рекрутинг). Создание собственной системы AI-автоматизации контента и интерактивных лид-магнитов.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Ранее</div>
+          <div>
+            <h3>B2B-продажи IT / SaaS и работа с разработкой</h3>
+            <p>Продвижение и продажи облачных сервисов для ресторанного бизнеса и систем идентификации Wi-Fi в связке с IT-командами. Привыкла говорить на одном языке с продажами и техническими специалистами.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Свой бизнес</div>
+          <div>
+            <h3>Управление собственными ресторанами (г. Владимир)</h3>
+            <p>Понимаю юнит-экономику, стоимость привлечения клиента, операционку и ответственность за итоговую кассу, а не абстрактные показатели ради отчёта.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Образование</div>
+          <div>
+            <h3>Два высших образования</h3>
+            <p>Юридическое и управление персоналом. Внимательна к договорам, рекламным ограничениям, фактам в текстах и выстраиванию процессов в команде.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="trust-card">
+        <h3>Принципы работы и что могу сделать на старте</h3>
+        <ul class="trust-list">
+          <li><b>Честность в цифрах:</b> разделяю собственные охваты, подтверждённые продажи и гипотезы для теста, не рисую «воздушные» KPI</li>
+          <li><b>Системность вместо ручного аврала:</b> выстраиваю рубрикатор, банк тем и понятный график публикаций вперёд</li>
+          <li><b>Быстрый вход в проект:</b> за первые 3-5 дней провожу аудит текущих площадок, конкурентов и воронки и предлагаю план первых шагов на 2 недели</li>
+          <li><b>NDA и этика:</b> не передаю закрытые кабинеты и не публикую конфиденциальные данные клиентов без согласия</li>
+        </ul>
+        <div class="trust-note">
+          <b>Готова к тестовому заданию или короткому созвону:</b> могу разобрать ваши текущие соцсети и точку потерь в воронке уже на первой встрече.
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="contact-box rv">
+      <div>
+        <div class="eyebrow" style="color:#ff9e8b;margin-bottom:10px">Открыта к предложениям</div>
+        <h2>Нужен контент-маркетолог, который закрывает и охваты, и воронки?</h2>
+        <p>Рассматриваю удалённую работу в команде (full-time / part-time) или ведение проекта под ключ. Напишите - обсудим задачи, площадки и KPI.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="contact-pill" href="https://t.me/SREDA_PRODAZH" target="_blank" rel="noopener">
+          <div>Telegram-канал «Среда продаж»<small>t.me/SREDA_PRODAZH · статьи, разборы и подход к работе</small></div>
+          <span>↗</span>
+        </a>
+        <a class="contact-pill" href="#demos">
+          <div>Интерактивные воронки<small>6 живых примеров, собранных на GitHub Pages</small></div>
+          <span>↑</span>
+        </a>
+        <button class="contact-pill" type="button" onclick="window.print()" style="cursor:pointer;text-align:left;font-family:inherit">
+          <div>Скачать PDF-версию резюме<small>Сформировать чистый документ для отклика в 1 клик</small></div>
+          <span>⎙</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">Елена Курскова · Контент-маркетинг, SMM и автоворонки · Данные кейсов подтверждены материалами проектов</div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+  <button class="lb-close" type="button" aria-label="Закрыть">&times;</button>
+  <div class="lb-in">
+    <img id="lb-img" src="" alt="">
+    <div class="lb-cap" id="lb-cap"></div>
+  </div>
+</div>
+
+<script>
+(() => {
+  // Scroll reveal
+  const rvs = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    rvs.forEach((el) => io.observe(el));
+  } else {
+    rvs.forEach((el) => el.classList.add('in'));
+  }
+
+  // Lightbox for proof screenshots
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lb-img');
+  const lbCap = document.getElementById('lb-cap');
+  const closeLb = () => {
+    lb.classList.remove('open');
+    lbImg.src = '';
+  };
+
+  document.querySelectorAll('.shot').forEach((card) => {
+    card.addEventListener('click', () => {
+      const img = card.querySelector('img');
+      if (!img) return;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = card.getAttribute('data-cap') || img.alt || '';
+      lb.classList.add('open');
+    });
+  });
+
+  lb.addEventListener('click', (e) => {
+    if (e.target === lb || e.target.closest('.lb-close')) closeLb();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lb.classList.contains('open')) closeLb();
+  });
+})();
+</script>
+</body>
+</html>
