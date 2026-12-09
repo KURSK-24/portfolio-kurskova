@@ -356,6 +356,23 @@ p{margin:0;text-wrap:pretty}
 .funnel-shots .shot figcaption{background:var(--dark-2);color:var(--dark-muted)}
 .funnel-shots .shot figcaption b{color:#fff}
 
+/* Video showcase */
+.vid-wrap{margin-top:32px;display:flex;flex-direction:column;gap:14px}
+.vid-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.vid-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.vid-grid{grid-template-columns:1fr 1fr;gap:10px}}
+.vid-card{
+  background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.vid-card video{
+  width:100%;aspect-ratio:9/16;object-fit:cover;background:#0e0d0c;display:block;
+}
+.vid-card .vid-cap{
+  padding:11px 13px;font-size:12.5px;color:var(--dark-muted);line-height:1.35;
+}
+.vid-card .vid-cap b{display:block;color:#fff;font-size:13.5px;margin-bottom:2px}
+
 /* System / Value grid */
 .sys-grid{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
@@ -458,7 +475,7 @@ p{margin:0;text-wrap:pretty}
 @media print{
   @page{margin:12mm}
   body{background:#fff;color:#111;font-size:12px;line-height:1.45}
-  .nav,.hero-cta,.btn-print,.lb,.gallery,.funnel-strip,.filters{display:none!important}
+  .nav,.hero-cta,.btn-print,.lb,.gallery,.funnel-strip,.filters,.vid-wrap{display:none!important}
   .case.hidden,.mini-case.hidden{display:flex!important}
   .sec,.hero{padding:14px 0;border:0}
   .sec-dark{background:#fff;color:#111}
@@ -700,6 +717,14 @@ p{margin:0;text-wrap:pretty}
             <div class="shot-img wide"><img src="img/case2-otchet.jpg" alt="Отчёт аналитики: 486 604 просмотра за 30 дней"></div>
             <figcaption><b>Отчёт 30 дней</b>486 604 просмотра · +9% в день</figcaption>
           </figure>
+          <figure class="shot" data-cap="Динамика за 2 недели работы: +18% просмотров в Instagram, +26% просмотров роликов (с 9 970 до 12 565 в день), в 5 раз больше вовлечений (с 39 до 199 в день)">
+            <div class="shot-img wide"><img src="img/case2-rost.jpg" alt="Рост за 2 недели: +18% IG, +26% ролики, x5 вовлечение"></div>
+            <figcaption><b>Рост за 2 недели</b>+26% ролики · ×5 вовлечений в день</figcaption>
+          </figure>
+          <figure class="shot" data-cap="Срез панели за 14 дней: 191 414 просмотров (91,9% дали Reels)">
+            <div class="shot-img wide"><img src="img/case2-14d.jpg" alt="191 414 просмотров за 14 дней"></div>
+            <figcaption><b>Срез за 14 дней</b>191 414 просмотров · 91,9% Reels</figcaption>
+          </figure>
           <figure class="shot" data-cap="Срез панели за 7 дней: 111 139 просмотров, 98,9% трафика с видео Reels">
             <div class="shot-img wide"><img src="img/case2-panel.jpg" alt="111 139 просмотров за 7 дней"></div>
             <figcaption><b>Панель за 7 дней</b>111 139 просмотров · 98,9% Reels</figcaption>
@@ -915,6 +940,28 @@ p{margin:0;text-wrap:pretty}
           <div class="shot-img"><img src="img/funnel-tg.jpg" alt="Пост в Telegram-канале"></div>
           <figcaption><b>3. Прогрев в TG</b>Перевод на продукт</figcaption>
         </figure>
+      </div>
+    </div>
+
+    <div class="vid-wrap rv">
+      <div class="eyebrow" style="color:#ff9e8b">Примеры вертикального видео и анимации (можно включить прямо здесь)</div>
+      <div class="vid-grid">
+        <div class="vid-card">
+          <video src="img/reel-sreda.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Динамичный Reels (свой бренд)</b>15 склеек по 0,6 с., заголовок под тест и воронку кодового слова</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/reel-client.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Faceless-рилс для клиента</b>Тёмная эстетика, триггерный хук на удержание и перевод в комментарии</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/ka1.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Анимированный слайд #1</b>Моушн-подача для каруселей и обложек с повышенным досмотром</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/ka2.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Анимированный слайд #2</b>Визуальный акцент под воронку и единый стиль ленты</div>
+        </div>
       </div>
     </div>
   </div>
