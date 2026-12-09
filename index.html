@@ -303,11 +303,30 @@ p{margin:0;text-wrap:pretty}
 .vid-card .vid-cap{padding:11px 13px;font-size:12.5px;color:var(--dark-muted);line-height:1.35}
 .vid-card .vid-cap b{display:block;color:#FAF6EC;font-size:13.5px;margin-bottom:2px}
 
-.prod-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media(max-width:860px){.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.prod-grid .shot{border-color:var(--dark-line);background:#120D09}
-.prod-grid .shot figcaption{background:var(--dark-2);color:var(--dark-muted)}
-.prod-grid .shot figcaption b{color:#FAF6EC}
+.prod-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prod-grid{grid-template-columns:1fr}}
+.icard{
+  background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s var(--ease),border-color .2s;
+}
+.icard:hover{transform:translateY(-3px);border-color:var(--gold-soft)}
+.icard-img{display:block;aspect-ratio:440/600;overflow:hidden;background:#0e0a07;border-bottom:1px solid var(--dark-line)}
+.icard-img img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.icard-body{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.icard-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--gold-soft)}
+.icard-body h4{font-family:var(--display);font-size:14.5px;font-weight:800;color:#FAF6EC;line-height:1.3}
+.icard-body p{font-size:13px;color:var(--dark-muted);line-height:1.45}
+.icard-foot{padding:0 16px 15px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.icard-link{font-size:13px;font-weight:700;color:var(--gold-soft);text-decoration:none}
+.icard-link:hover{text-decoration:underline}
+
+.rep-wrap{margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.rep-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.rep-grid{grid-template-columns:1fr}}
+.rep-grid .shot{background:#fff}
+.rep-grid .shot-img{aspect-ratio:4/3;background:#fff;padding:6px}
+.rep-grid .shot img{object-fit:contain;object-position:center}
 
 /* System & PROSCALE upgrades */
 .niche-strip{
@@ -769,24 +788,70 @@ p{margin:0;text-wrap:pretty}
     </div>
 
     <div class="prod-wrap rv">
-      <div class="eyebrow">Примеры упаковки мини-продуктов и лендингов в проектах</div>
+      <div class="eyebrow">Живые стартовые экраны, веб-кодинг и механика внутри (можно открыть и пройти)</div>
       <div class="prod-grid">
-        <figure class="shot" data-cap="Карточка мини-продукта по хорарной астрологии с кнопкой оплаты 990 ₽">
-          <div class="shot-img"><img src="img/prod-horar.jpg" alt="Упаковка продукта Хорар за 990 ₽"></div>
-          <figcaption><b>Мини-продукт 990 ₽</b>Оффер и кнопка оплаты</figcaption>
-        </figure>
-        <figure class="shot" data-cap="Упаковка недельного практического разбора для нумеролога со скидкой 48 часов">
-          <div class="shot-img"><img src="img/prod-numerolog.jpg" alt="Продукт нумеролога с таймером"></div>
-          <figcaption><b>Разбор 2 490 ₽</b>Дедлайн 48 часов</figcaption>
-        </figure>
-        <figure class="shot" data-cap="Страница мини-курса «Сам себе астролог» с позиционированием эксперта">
-          <div class="shot-img"><img src="img/prod-astrolog.jpg" alt="Лендинг мини-курса Сам себе астролог"></div>
-          <figcaption><b>Мини-курс</b>Позиционирование и программа</figcaption>
-        </figure>
-        <figure class="shot" data-cap="Упаковка марафона лёгкости и Telegram-канала для нутрициолога">
-          <div class="shot-img"><img src="img/prod-marafon.jpg" alt="Марафон лёгкости в Telegram"></div>
-          <figcaption><b>Марафон в Telegram</b>Упаковка канала и старт</figcaption>
-        </figure>
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener"><img src="img/shot-karma.jpg" alt="Интерактивный калькулятор Карма 2027"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Оксана Смирнова · Интерактив</span>
+            <h4>«Карма 2027» · Персональная задача года</h4>
+            <p>Расчёт по дате рождения (лунные узлы и Сатурн): открывает задачу 2027 года в деньгах, карьере, отношениях и переводит в продукт.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener"><img src="img/shot-trevoga.jpg" alt="Интерактивный тест Тревога 2027"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Оксана Смирнова · Интерактив (82,8% доходимость)</span>
+            <h4>«Тревога / Код спокойствия 2027»</h4>
+            <p>Калькулятор по дате и времени рождения + выбору тревоги: бесплатно открывает разбор одной сферы и ведёт на оплату и в бот.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener"><img src="img/shot-inna.jpg" alt="Тест психолога Инны Миррев Почему он не пишет первым"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Инна Миррев · Тест для психолога</span>
+            <h4>«Почему он не пишет первым?»</h4>
+            <p>7 вопросов в живом стиле + диагностика по методу «Архитектура выбора», бонус-совет и воронка в закрытый клуб с таймером и Продамусом.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-money.jpg" alt="Денежный код Наталья Кравченко"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Кравченко · Нумерология</span>
+            <h4>«Рассчитай свой денежный код»</h4>
+            <p>Мгновенный расчёт 4 цифр по дате рождения прямо в браузере (метод «Матрица судьбы»), пример разбора и перевод в личную работу.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-love.jpg" alt="Совместимость Код любви Наталья Кравченко"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Кравченко · Парный расчёт</span>
+            <h4>«Код любви» · Совместимость по 2 датам</h4>
+            <p>Ввод дат обоих партнёров и разбор: на чём держится союз, что его разрушает и в каком направлении идут отношения.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener"><img src="img/shot-shakirova-landing.jpg" alt="Лендинг и интерактив Натальи Шакировой"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Шакирова · Лендинг + интерактив</span>
+            <h4>Лендинг разборов и «Прогноз на месяц»</h4>
+            <p>Премиальный лендинг «Не гадание, а точный аудит жизни» с продуктами и интерактивным расчётом на базе реальных эфемерид.</p>
+          </div>
+          <div class="icard-foot">
+            <a class="icard-link" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener">Лендинг →</a>
+            <a class="icard-link" href="https://kursk-24.github.io/prognoz-shakirova/" target="_blank" rel="noopener">Интерактив прогноза →</a>
+          </div>
+        </article>
       </div>
     </div>
 
@@ -965,6 +1030,24 @@ p{margin:0;text-wrap:pretty}
         <div class="sys-num">06</div>
         <h3>Сборка контент-команды и аналитика</h3>
         <p>Собираю отдел маркетинга (без отдела продаж и CRM), налаживаю приёмку и свожу статистику соцсетей, ботов, Яндекс Метрики и оплат в отчёт.</p>
+      </div>
+    </div>
+
+    <div class="rep-wrap rv">
+      <div class="eyebrow">Примеры форматов отчётов для руководителя и клиента (заполняем под ваш проект)</div>
+      <div class="rep-grid">
+        <figure class="shot" data-cap="Образец ежемесячного отчёта SMM-специалиста: прирост подписчиков, охваты, ER, медиана по Reels/каруселям/постам, стоимость заявки и записи">
+          <div class="shot-img"><img src="img/report-smm.png" alt="Образец отчёта SMM-специалиста"></div>
+          <figcaption><b>Отчёт SMM (формат)</b>Подписчики, ER, форматы контента, цена заявки и записи</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Образец отчёта маркетолога (лист 1): план/факт по заявкам и выручке, ROMI, ДРР, цена клиента и рентабельность привлечения">
+          <div class="shot-img"><img src="img/report-marketolog-1.png" alt="Образец отчёта маркетолога: финансы и ROMI"></div>
+          <figcaption><b>Отчёт маркетолога · Деньги</b>План/факт, ДРР, ROMI и допустимая цена клиента</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Образец отчёта маркетолога (лист 2): эффективность по каналам (Reels, TG, VK, Директ), воронка и причины отказов">
+          <div class="shot-img"><img src="img/report-marketolog-2.png" alt="Образец отчёта маркетолога: каналы и причины отказов"></div>
+          <figcaption><b>Отчёт маркетолога · Каналы</b>Заявки и оплаты по источникам + разбор причин отказов</figcaption>
+        </figure>
       </div>
     </div>
 
