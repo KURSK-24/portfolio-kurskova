@@ -134,22 +134,28 @@ p{margin:0;text-wrap:pretty}
   padding:4px 9px;border-radius:999px;white-space:nowrap;flex-shrink:0;
 }
 
-/* Numbers bar */
+/* Numbers bar (PROSCALE 6-badge strip with dark accent) */
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.hero-pills .role-pill{margin-bottom:0}
 .stats-strip{
-  margin-top:32px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+  margin-top:32px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;
 }
-@media(max-width:860px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:460px){.stats-strip{grid-template-columns:1fr}}
+@media(max-width:1020px){.stats-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stat-box{
   background:var(--card);border:1px solid var(--line);border-radius:18px;
-  padding:18px 20px;display:flex;flex-direction:column;gap:5px;
+  padding:16px 16px;display:flex;flex-direction:column;gap:5px;
 }
+.stat-box.dark{background:var(--dark);color:#FAF6EC;border-color:var(--dark-line)}
+.stat-box.dark small{color:var(--dark-muted)}
+.stat-box.dark b{color:#FAF6EC}
 .stat-box b{
-  font-family:var(--display);font-size:clamp(22px,2.5vw,28px);font-weight:800;
-  color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1;
+  font-family:var(--display);font-size:clamp(17px,1.75vw,21px);font-weight:800;
+  color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15;white-space:nowrap;
 }
 .stat-box b span{color:var(--accent)}
-.stat-box small{font-size:13.5px;color:var(--muted);line-height:1.35}
+.stat-box.dark b span{color:var(--gold-soft)}
+.stat-box small{font-size:12.5px;color:var(--muted);line-height:1.35}
 
 /* Sections */
 .sec{padding:clamp(44px,6vw,76px) 0}
@@ -533,9 +539,12 @@ p{margin:0;text-wrap:pretty}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="role-pill">Резюме и портфолио · Контент-маркетолог, SMM-стратег, архитектор систем</div>
-        <h1>Елена Курскова: контент-системы, которые доводят охваты до <em>оплат</em></h1>
-        <p class="hero-lead">Предприниматель с 20-летним стажем, более 6 лет в контент-маркетинге, SMM и продюсировании. Более 50 проектов и автоворонок только за 1 год, а всего с моей помощью с нуля стартовали свыше 1 000 экспертов. Строю всю связку: от стратегии на аналитике рынка, Reels (включая пробный режим), каруселей и SEO-статей до лендингов, чат-ботов, сборки команды и отчётов по конверсиям.</p>
+        <div class="hero-pills">
+          <div class="role-pill">Контент-маркетолог, SMM-стратег · 6+ лет в SMM</div>
+          <div class="role-pill">Удалённо · штат или проект под ключ</div>
+        </div>
+        <h1><em>+30% к выручке</em> через контент-системы, Reels и автоворонки</h1>
+        <p class="hero-lead">Елена Курскова · предприниматель с 20-летним стажем, более 6 лет в контент-маркетинге и запусках. Свыше 50 проектов автоворонок за год и 1 000+ стартов экспертов с нуля. Закрываю всю цепочку: от стратсессии и переупаковки Telegram до Reels (включая пробный режим), лендингов, интерактивов и отчётов по конверсиям.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#cases">Смотреть кейсы и цифры</a>
           <a class="btn btn-ghost" href="#system">Как устроена система</a>
@@ -563,26 +572,34 @@ p{margin:0;text-wrap:pretty}
 
     <div class="stats-strip rv">
       <div class="stat-box">
-        <b>4,5 <span>млн ₽</span></b>
-        <small>Рекордный запуск за 3 недели (контент, прогрев и дожим до оплаты)</small>
+        <b>50<span>+</span></b>
+        <small>Проектов автоворонок за 1 год</small>
       </div>
       <div class="stat-box">
-        <b>140 <span>→ 3 477</span></b>
-        <small>Подписчиков в Instagram без бюджета (9 роликов от 122К до 569К, до 538 подписок с видео)</small>
+        <b>17<span>+</span></b>
+        <small>Ниш: от недвижимости и строительства до бьюти и психологии</small>
+      </div>
+      <div class="stat-box">
+        <b>4,5 <span>млн ₽</span></b>
+        <small>Рекордный запуск за 3 недели (прогрев и дожим)</small>
+      </div>
+      <div class="stat-box">
+        <b>1 000<span>+</span></b>
+        <small>Экспертов стартовали с нуля с моей помощью</small>
       </div>
       <div class="stat-box">
         <b>82,8<span>%</span></b>
-        <small>Доходимость до результата в калькуляторе-воронке (37,4% дошли до карточки тарифов)</small>
+        <small>Доходимость в калькуляторе (30 290 расчётов)</small>
       </div>
-      <div class="stat-box">
-        <b>50<span>+</span></b>
-        <small>Проектов и автоворонок за 1 год · более 1 000 экспертов стартовали с нуля</small>
+      <div class="stat-box dark">
+        <b>+30<span>%</span></b>
+        <small>Прирост выручки за 3 нед. у риелтора · рост IG 140 → 3 477 без бюджета</small>
       </div>
     </div>
 
-    <div class="niche-strip rv">
-      <b>Опыт в 14+ нишах:</b>
-      <span>Недвижимость</span> · <span>Красота и трихология</span> · <span>Коучинг</span> · <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
+    <div class="niche-strip rv" style="flex-direction:column;align-items:flex-start;gap:8px">
+      <div><b>Кейсы и проекты (17+ ниш):</b> <span>Авторские туры</span> · <span>Недвижимость и риелторы</span> · <span>Строительство</span> · <span>Финансовая аналитика</span> · <span>Юриспруденция и банкротство</span> · <span>Товарка и магазин сувениров</span> · <span>Психология</span> · <span>Коучинг</span> · <span>Энергопрактики</span> · <span>Нутрициология</span> · <span>Йога</span> · <span>Астрология</span> · <span>Нумерология</span> · <span>Бьюти</span> · <span>Онлайн-рекрутинг</span> · <span>B2B / IT SaaS</span></div>
+      <div><b>Актуальные направления сейчас:</b> <span>Кафе и рестораны (HoReCa)</span> · <span>Фитнес-индустрия</span> · <span>Подбор персонала и рекрутинг</span> · <span>Недвижимость</span> · <span>Бьюти-сфера</span></div>
     </div>
   </div>
 </header>
