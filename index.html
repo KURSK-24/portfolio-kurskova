@@ -309,7 +309,21 @@ p{margin:0;text-wrap:pretty}
 .prod-grid .shot figcaption{background:var(--dark-2);color:var(--dark-muted)}
 .prod-grid .shot figcaption b{color:#FAF6EC}
 
-/* System */
+/* System & PROSCALE upgrades */
+.niche-strip{
+  margin-top:18px;padding:12px 16px;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted);
+}
+.niche-strip b{color:var(--ink);font-family:var(--display);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.niche-strip span{font-weight:600;color:var(--ink)}
+
+.rules-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:860px){.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.rules-grid{grid-template-columns:1fr}}
+.rule{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.rule b{display:block;font-size:14.5px;margin-bottom:4px;color:var(--ink)}
+.rule span{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+
 .sys-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media(max-width:860px){.sys-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.sys-grid{grid-template-columns:1fr}}
@@ -463,6 +477,11 @@ p{margin:0;text-wrap:pretty}
         <b>1 000<span>+</span></b>
         <small>Экспертов стартовали с нуля с моей помощью, включая запуски до 1,2 млн ₽</small>
       </div>
+    </div>
+
+    <div class="niche-strip rv">
+      <b>Опыт в 12+ нишах:</b>
+      <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Бьюти и трихология</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
     </div>
   </div>
 </header>
@@ -871,6 +890,13 @@ p{margin:0;text-wrap:pretty}
         <h3>Сквозная отчётность по воронке</h3>
         <p>Свожу статистику Instagram, Telegram, бота, Яндекс Метрики и оплат в один отчёт: вижу, где держит контент и на каком шаге отваливаются деньги.</p>
       </div>
+    </div>
+
+    <div class="rules-grid rv">
+      <div class="rule"><b>Сама приношу темы и решения</b><span>Руководителю не нужно писать мне ТЗ на каждый пост - я сама анализирую спрос и предлагаю план.</span></div>
+      <div class="rule"><b>Делаю руками и с командой</b><span>Умею и смонтировать/сверстать сама, и поставить чёткую задачу сценаристам, монтажёрам и нейросетям.</span></div>
+      <div class="rule"><b>Отчитываюсь цифрами каждую неделю</b><span>Охваты, входы в бот, доходимость до тарифов, конверсия % и стоимость результата.</span></div>
+      <div class="rule"><b>Честно о сроках</b><span>При живой базе первые заявки идут с 1-2 недели. Выстраивание канала и воронки с нуля занимает 1-3 месяца.</span></div>
     </div>
   </div>
 </section>
