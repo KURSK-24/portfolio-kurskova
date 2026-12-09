@@ -354,12 +354,15 @@ p{margin:0;text-wrap:pretty}
 .strat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
 @media(max-width:860px){.strat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.strat-grid{grid-template-columns:1fr}}
-.strat-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:.2s transform,.2s border-color}
+.strat-card{background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:.2s transform,.2s border-color}
 .strat-card:hover{transform:translateY(-2px);border-color:var(--gold-soft)}
+.strat-thumb{aspect-ratio:16/10;overflow:hidden;background:#16100B;border-bottom:1px solid var(--line)}
+.strat-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.strat-body{padding:15px 18px 8px;flex:1}
 .strat-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
-.strat-card h4{font-family:var(--display);font-size:14.5px;font-weight:800;line-height:1.3;margin-top:5px}
+.strat-card h4{font-family:var(--display);font-size:14.5px;font-weight:800;line-height:1.3;margin-top:5px;color:var(--ink)}
 .strat-card p{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:5px}
-.strat-foot{font-size:13px;font-weight:700;color:var(--ink)}
+.strat-foot{padding:0 18px 16px;font-size:13px;font-weight:700;color:var(--accent)}
 
 /* Skills */
 .skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -916,52 +919,70 @@ p{margin:0;text-wrap:pretty}
       <div class="strat-grid rv">
         <a class="strat-card" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">Красота и маркетплейс</span>
-            <h4>Стратегия «Красота Маркет»</h4>
-            <p>Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.</p>
+            <div class="strat-thumb"><img src="img/strat-krasota.jpg" alt="Стартовый экран стратегии Красота Маркет"></div>
+            <div class="strat-body">
+              <span class="strat-tag">Красота и маркетплейс</span>
+              <h4>Стратегия «Красота Маркет»</h4>
+              <p>Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.</p>
+            </div>
           </div>
           <span class="strat-foot">Открыть стратегию →</span>
         </a>
         <a class="strat-card" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">Красота и трихология</span>
-            <h4>Стратегия Арины Грибовой</h4>
-            <p>Контент-завод на нейронках: план до 8 единиц в день, форматы роликов и два лид-магнита.</p>
+            <div class="strat-thumb"><img src="img/strat-gribova.jpg" alt="Стартовый экран стратегии Арины Грибовой"></div>
+            <div class="strat-body">
+              <span class="strat-tag">Красота и трихология</span>
+              <h4>Стратегия Арины Грибовой</h4>
+              <p>Контент-завод на нейронках: план до 8 единиц в день, форматы роликов и два лид-магнита.</p>
+            </div>
           </div>
           <span class="strat-foot">Открыть стратегию →</span>
         </a>
         <a class="strat-card" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">Коучинг и обучение</span>
-            <h4>«Завод горящих глаз» (Павел Кочкин)</h4>
-            <p>Вход в воронку из Reels, разбор сегментов аудитории и маршрут от охватов к основному продукту.</p>
+            <div class="strat-thumb"><img src="img/strat-kochkin.jpg" alt="Стартовый экран стратегии Завод горящих глаз"></div>
+            <div class="strat-body">
+              <span class="strat-tag">Коучинг и обучение</span>
+              <h4>«Завод горящих глаз» (Павел Кочкин)</h4>
+              <p>Вход в воронку из Reels, разбор сегментов аудитории и маршрут от охватов к основному продукту.</p>
+            </div>
           </div>
           <span class="strat-foot">Открыть стратегию →</span>
         </a>
         <a class="strat-card" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">HoReCa + онлайн-продукт</span>
-            <h4>Кафе «Хуторок» и Оксана Штейнборн</h4>
-            <p>Контент-завод в два шага: привлечение трафика в заведение и сборка онлайн-продукта на этой базе.</p>
+            <div class="strat-thumb"><img src="img/strat-hutorok.jpg" alt="Стартовый экран стратегии Кафе Хуторок"></div>
+            <div class="strat-body">
+              <span class="strat-tag">HoReCa + онлайн-продукт</span>
+              <h4>Кафе «Хуторок» и Оксана Штейнборн</h4>
+              <p>Контент-завод в два шага: привлечение трафика в заведение и сборка онлайн-продукта на этой базе.</p>
+            </div>
           </div>
           <span class="strat-foot">Открыть стратегию →</span>
         </a>
         <a class="strat-card" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">Онлайн-школа и психология</span>
-            <h4>Елизавета · Таропсихология</h4>
-            <p>Готовая стратегия и коммерческое предложение с разбивкой по продуктовой линейке, трафику и воронке.</p>
+            <div class="strat-thumb"><img src="img/strat-taro.jpg" alt="Стартовый экран стратегии Елизавета Таропсихология"></div>
+            <div class="strat-body">
+              <span class="strat-tag">Онлайн-школа и психология</span>
+              <h4>Елизавета · Таропсихология</h4>
+              <p>Готовая стратегия и коммерческое предложение с разбивкой по продуктовой линейке, трафику и воронке.</p>
+            </div>
           </div>
           <span class="strat-foot">Открыть стратегию →</span>
         </a>
-        <div class="strat-card">
+        <a class="strat-card" href="nedvizhimost-strategiya.html" target="_blank" rel="noopener">
           <div>
-            <span class="strat-tag">Недвижимость и риелторы</span>
-            <h4>4-уровневая стратегия для риелтора</h4>
-            <p>Внутренняя разработка под рынок недвижимости бизнес-класса: ресёрч спроса, 8-недельный прототип, автоворонка и линейка услуг.</p>
+            <div class="strat-thumb"><img src="img/strat-nedvizh.jpg" alt="Стартовый экран 4-уровневой стратегии для риелтора"></div>
+            <div class="strat-body">
+              <span class="strat-tag">Недвижимость и риелторы</span>
+              <h4>4-уровневая стратегия для риелтора</h4>
+              <p>Разработка под рынок недвижимости бизнес-класса: ресёрч спроса, 8-недельный прототип, контент-план и воронка.</p>
+            </div>
           </div>
-          <span class="strat-foot" style="color:var(--muted)">Собрано для клиента · внутренняя документация</span>
-        </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
       </div>
     </div>
 

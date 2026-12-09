@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4-уровневая стратегия для риелтора | Недвижимость бизнес-класса</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF6EC;--paper-2:#F2EAD8;--card:#FFFFFF;
+  --ink:#17110C;--muted:#5B4F43;--line:rgba(23,17,12,.12);
+  --accent:#C21F3A;--accent-soft:#FBE8EB;--gold:#A9803E;--gold-soft:#D4B67B;
+  --dark:#16100B;--dark-2:#221912;
+  --display:'Unbounded',sans-serif;--body:'Golos Text',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+.top-bar{background:var(--dark);color:#FAF6EC;padding:12px 0;font-size:13px;border-bottom:1px solid rgba(255,255,255,.1)}
+.top-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.back-link{color:var(--gold-soft);text-decoration:none;font-weight:700}
+.back-link:hover{text-decoration:underline}
+.hero{padding:48px 0 36px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#FAF6EC 0%,#F4ECE0 100%)}
+.pill{display:inline-flex;padding:6px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+h1{font-family:var(--display);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin-bottom:14px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:17px;color:var(--muted);max-width:72ch}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:760px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.m{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.m b{display:block;font-family:var(--display);font-size:22px;font-weight:800;color:var(--accent)}
+.m span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
+.sec{padding:44px 0}
+.sec.alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--display);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+h2{font-family:var(--display);font-size:clamp(20px,2.8vw,28px);font-weight:800;margin-bottom:18px}
+.grid-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:680px){.grid-4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.num{font-family:var(--display);font-size:20px;font-weight:800;color:var(--accent);margin-bottom:6px}
+.card h3{font-family:var(--display);font-size:16px;font-weight:800;margin-bottom:8px}
+.card p,.card li{font-size:14.5px;color:var(--muted);line-height:1.5}
+.card ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.table-wrap{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-family:var(--display);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;background:var(--dark);color:#FAF6EC}
+tr:last-child td{border-bottom:0}
+.note{margin-top:18px;background:var(--dark);color:#FAF6EC;border-radius:18px;padding:20px 22px}
+.note b{color:var(--gold-soft)}
+.foot{padding:28px 0;text-align:center;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="wrap">
+    <span>Пример готовой стратегии · Недвижимость бизнес-класса (Москва и МО)</span>
+    <a class="back-link" href="index.html#demos">← Вернуться в портфолио</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="pill">Кейс-стратегия · Сборка системы под высокий чек</div>
+    <h1>4-уровневая стратегия для <em>риелтора</em>: как превратить разрозненный контент в поток сделок</h1>
+    <p class="lead">Разбор задачи: у эксперта уже есть продакшн и видео, но каналы говорят о разном, трафик не попадает в нужный сегмент и нет единой связки до заявки. Вместо совета «просто снимайте больше роликов» собрали 4-уровневую систему маркетинга с 8-недельным прототипом.</p>
+    <div class="metrics">
+      <div class="m"><b>4 уровня</b><span>Единая архитектура от охвата до сделки</span></div>
+      <div class="m"><b>8 недель</b><span>Фаза 1: рабочий прототип и тесты</span></div>
+      <div class="m"><b>120+ рол.</b><span>5 постов и 1-5 Reels/день в связке</span></div>
+      <div class="m"><b>От ~30 млн ₽</b><span>Фокус на бизнес-класс и вторичку/новостройки</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="eyebrow">Диагностика точки А</div>
+    <h2>Почему продакшн сам по себе не даёт системных заявок</h2>
+    <div class="grid-4">
+      <article class="card">
+        <div class="num">01</div>
+        <h3>Разрыв мостика между площадками</h3>
+        <p>Отдельные ролики и каналы качественные, но один канал говорит про одно, другой про другое. QR-код или ссылка из видео приводит человека в Telegram, где его встречает совсем другая повестка.</p>
+      </article>
+      <article class="card">
+        <div class="num">02</div>
+        <h3>Роль эксперта: лицо бренда, а не копирайтер</h3>
+        <p>Эксперт не должен каждый день думать, о чём снять и что написать. Контент-завод забирает аналитику, сценарии и посты, а эксперту остаются живые выступления перед камерой и показы объектов.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow">Архитектура решения</div>
+    <h2>Четыре элемента, которые работают только вместе и по порядку</h2>
+    <div class="grid-4">
+      <article class="card">
+        <div class="num">Уровень 1</div>
+        <h3>Позиционирование и сегмент спроса</h3>
+        <ul>
+          <li>Углублённое изучение аудитории: потребности, страхи перед сделкой, скрытые возражения покупателей бизнес-класса</li>
+          <li>Параллельное ведение новостроек и вторички под реальные перетоки спроса</li>
+          <li>Сначала смыслы и оффер, потом переупаковка шапок и хайлайтов</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="num">Уровень 2</div>
+        <h3>Связка площадок: хаб + трафик</h3>
+        <ul>
+          <li>Telegram-канал становится центральным хабом прогрева и накопления базы</li>
+          <li>Instagram Reels и YouTube Shorts работают как бесплатный перелив</li>
+          <li>Формат показов реальных объектов с телефона без дорогой студии + faceless-нарезки</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="num">Уровень 3</div>
+        <h3>Фаза 1 (8 недель): прототип системы</h3>
+        <ul>
+          <li>Минимум 5 постов в неделю в Telegram + рост темпа Reels до 3-5 роликов в день</li>
+          <li>Сборка чат-бота и единой точки входа по кодовому слову</li>
+          <li>Два трека трафика сразу: платные тесты на быструю проверку + органика</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="num">Уровень 4</div>
+        <h3>Фаза 2 (3-й месяц): докрутка по цифрам</h3>
+        <ul>
+          <li>Убираем лишние рубрики, оставляем связки, подтверждённые переходами</li>
+          <li>Подключаем живые/онлайн-разборы и мини-продукты (чек-листы, аудит сделки)</li>
+          <li>Сравниваем конверсию в заявку с бенчмарками ниши</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="eyebrow">Разбивка по объёму работ на старте (8 недель)</div>
+    <h2>Что входит в запуск прототипа системы</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Блок</th><th>Состав работы</th><th>Объём (фаза 1)</th></tr></thead>
+        <tbody>
+          <tr><td><b>Стратегия и ресёрч</b></td><td>Позиционирование, разбор конкурентов, анализ ЦА и спроса</td><td>Старт проекта</td></tr>
+          <tr><td><b>Контент в Telegram</b></td><td>Упаковка хаба + посты в голосе эксперта по контент-плану</td><td>~40 постов за 8 нед.</td></tr>
+          <tr><td><b>Вертикальное видео</b></td><td>Сценарии, заголовки, нейроописания и монтаж под Reels/Shorts</td><td>~120 роликов</td></tr>
+          <tr><td><b>Автоматизация и бот</b></td><td>Сборка чат-бота и мостика из кодового слова в заявку/прогрев</td><td>Под ключ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <b>Честный горизонт в недвижимости с высоким чеком:</b> при сделках от ~30 млн ₽ цикл принятия решения длинный, это не импульсная покупка за 990 ₽. Поэтому стратегия разделена на два шага: за 8 недель собирается и тестируется рабочий прототип, а с 3-го месяца система масштабируется по фактическим замерам воронки.
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap"><a class="back-link" href="index.html#demos">← Назад к портфолио и другим стратегиям</a></div>
+</footer>
+</body>
+</html>
