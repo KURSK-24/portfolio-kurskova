@@ -405,11 +405,12 @@ p{margin:0;text-wrap:pretty}
 
 /* System & PROSCALE upgrades */
 .niche-strip{
-  margin-top:18px;padding:12px 16px;background:var(--paper-2);border:1px solid var(--line);
-  border-radius:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted);
+  margin-top:16px;padding:14px 18px;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:16px;display:flex;flex-direction:column;gap:8px;font-size:12.5px;color:var(--muted);
 }
-.niche-strip b{color:var(--ink);font-family:var(--display);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-.niche-strip span{font-weight:600;color:var(--ink)}
+.niche-strip-head{font-family:var(--display);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.niche-tags{display:flex;flex-wrap:wrap;gap:6px}
+.niche-tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-weight:600;color:var(--ink);font-size:12px}
 
 .rules-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
 @media(max-width:860px){.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -597,9 +598,25 @@ p{margin:0;text-wrap:pretty}
       </div>
     </div>
 
-    <div class="niche-strip rv" style="flex-direction:column;align-items:flex-start;gap:8px">
-      <div><b>Кейсы и проекты (17+ ниш):</b> <span>Авторские туры</span> · <span>Недвижимость и риелторы</span> · <span>Строительство</span> · <span>Финансовая аналитика</span> · <span>Юриспруденция и банкротство</span> · <span>Товарка и магазин сувениров</span> · <span>Психология</span> · <span>Коучинг</span> · <span>Энергопрактики</span> · <span>Нутрициология</span> · <span>Йога</span> · <span>Астрология</span> · <span>Нумерология</span> · <span>Бьюти</span> · <span>Онлайн-рекрутинг</span> · <span>B2B / IT SaaS</span></div>
-      <div><b>Актуальные направления сейчас:</b> <span>Кафе и рестораны (HoReCa)</span> · <span>Фитнес-индустрия</span> · <span>Подбор персонала и рекрутинг</span> · <span>Недвижимость</span> · <span>Бьюти-сфера</span></div>
+    <div class="niche-strip rv">
+      <div class="niche-strip-head">Опыт в 17+ нишах (эксперты, онлайн-школы, услуги и бизнес):</div>
+      <div class="niche-tags">
+        <span>Психология и коучинг</span>
+        <span>Бьюти-сфера</span>
+        <span>Недвижимость</span>
+        <span>Строительство</span>
+        <span>Юриспруденция и банкротство</span>
+        <span>Финансы</span>
+        <span>Нутрициология</span>
+        <span>Йога и фитнес</span>
+        <span>Астрология и нумерология</span>
+        <span>Энергопрактики</span>
+        <span>Авторские туры</span>
+        <span>Товарка и сувениры</span>
+        <span>Рекрутинг и HR</span>
+        <span>HoReCa</span>
+        <span>B2B / IT SaaS</span>
+      </div>
     </div>
   </div>
 </header>
