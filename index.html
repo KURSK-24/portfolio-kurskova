@@ -332,6 +332,16 @@ p{margin:0;text-wrap:pretty}
 .sys-card h3{font-family:var(--display);font-size:15.5px;font-weight:800}
 .sys-card p{font-size:14.5px;color:var(--muted);line-height:1.5}
 
+.strat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:860px){.strat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.strat-grid{grid-template-columns:1fr}}
+.strat-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:.2s transform,.2s border-color}
+.strat-card:hover{transform:translateY(-2px);border-color:var(--gold-soft)}
+.strat-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+.strat-card h4{font-family:var(--display);font-size:14.5px;font-weight:800;line-height:1.3;margin-top:5px}
+.strat-card p{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:5px}
+.strat-foot{font-size:13px;font-weight:700;color:var(--ink)}
+
 /* Skills */
 .skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media(max-width:860px){.skills-grid{grid-template-columns:1fr}}
@@ -432,9 +442,9 @@ p{margin:0;text-wrap:pretty}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="role-pill">Резюме и портфолио · Контент-маркетолог / SMM-стратег</div>
-        <h1>Елена Курскова: контент, который доводит охваты до <em>оплат</em></h1>
-        <p class="hero-lead">Предприниматель с 20-летним стажем, более 6 лет в контент-маркетинге, SMM и продюсировании. С моей помощью с нуля стартовали больше 1 000 экспертов. Строю всю цепочку: от виральных Reels без бюджета и прогревов до автоворонок, интерактивных лид-магнитов и отчётов по конверсиям.</p>
+        <div class="role-pill">Резюме и портфолио · Контент-маркетолог, SMM-стратег, архитектор систем</div>
+        <h1>Елена Курскова: контент-системы, которые доводят охваты до <em>оплат</em></h1>
+        <p class="hero-lead">Предприниматель с 20-летним стажем, более 6 лет в контент-маркетинге, SMM и продюсировании. Более 50 проектов и автоворонок только за 1 год, а всего с моей помощью с нуля стартовали свыше 1 000 экспертов. Строю всю связку: от стратегии на аналитике рынка, Reels (включая пробный режим), каруселей и SEO-статей до лендингов, чат-ботов, сборки команды и отчётов по конверсиям.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#cases">Смотреть кейсы и цифры</a>
           <a class="btn btn-ghost" href="#demos">Видео и живые воронки</a>
@@ -474,14 +484,14 @@ p{margin:0;text-wrap:pretty}
         <small>Доходимость до результата в калькуляторе-воронке (37,4% дошли до карточки тарифов)</small>
       </div>
       <div class="stat-box">
-        <b>1 000<span>+</span></b>
-        <small>Экспертов стартовали с нуля с моей помощью, включая запуски до 1,2 млн ₽</small>
+        <b>50<span>+</span></b>
+        <small>Проектов и автоворонок за 1 год · более 1 000 экспертов стартовали с нуля</small>
       </div>
     </div>
 
     <div class="niche-strip rv">
-      <b>Опыт в 12+ нишах:</b>
-      <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Бьюти и трихология</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
+      <b>Опыт в 14+ нишах:</b>
+      <span>Недвижимость</span> · <span>Красота и трихология</span> · <span>Коучинг</span> · <span>Астрология</span> · <span>Психология</span> · <span>Нутрициология</span> · <span>Йога и практики</span> · <span>Онлайн-рекрутинг</span> · <span>Юриспруденция</span> · <span>Бухгалтерия</span> · <span>Нумерология</span> · <span>Наставничество</span> · <span>HoReCa</span> · <span>B2B / IT SaaS</span>
     </div>
   </div>
 </header>
@@ -634,8 +644,8 @@ p{margin:0;text-wrap:pretty}
     </div>
 
     <div style="margin-top:32px;margin-bottom:16px">
-      <div class="eyebrow">Запуски, вебинарные автоворонки и малые базы</div>
-      <h3 style="font-family:var(--display);font-size:clamp(20px,2.6vw,26px);margin-top:4px">Ещё 7 подтверждённых кейсов в цифрах</h3>
+      <div class="eyebrow">Более 50 проектов и автоворонок за 1 год</div>
+      <h3 style="font-family:var(--display);font-size:clamp(20px,2.6vw,26px);margin-top:4px">Одни из свежих кейсов в цифрах</h3>
     </div>
 
     <div class="mini-grid">
@@ -824,6 +834,62 @@ p{margin:0;text-wrap:pretty}
       </a>
     </div>
 
+    <div style="margin-top:34px">
+      <div class="eyebrow">Стратегия за вечер на аналитике рынка и ресёрче</div>
+      <h3 style="font-family:var(--display);font-size:clamp(18px,2.4vw,24px);margin-top:4px">Примеры стратегий, контент-планов с цифрами и продуктовых линеек</h3>
+      <p style="font-size:14.5px;color:var(--muted);max-width:74ch;margin-top:6px">От идеи до документа с анализом конкурентов, планом по цифрам, мини-продуктами и схемой воронки. Собираю быстро под конкретный рынок, без общих советов.</p>
+      <div class="strat-grid rv">
+        <a class="strat-card" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Красота и маркетплейс</span>
+            <h4>Стратегия «Красота Маркет»</h4>
+            <p>Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Красота и трихология</span>
+            <h4>Стратегия Арины Грибовой</h4>
+            <p>Контент-завод на нейронках: план до 8 единиц в день, форматы роликов и два лид-магнита.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Коучинг и обучение</span>
+            <h4>«Завод горящих глаз» (Павел Кочкин)</h4>
+            <p>Вход в воронку из Reels, разбор сегментов аудитории и маршрут от охватов к основному продукту.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">HoReCa + онлайн-продукт</span>
+            <h4>Кафе «Хуторок» и Оксана Штейнборн</h4>
+            <p>Контент-завод в два шага: привлечение трафика в заведение и сборка онлайн-продукта на этой базе.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <a class="strat-card" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener">
+          <div>
+            <span class="strat-tag">Онлайн-школа и психология</span>
+            <h4>Стратегия и КМ для Таропсихологии</h4>
+            <p>Коммерческое предложение с разбивкой по продуктовой линейке, трафику и воронке.</p>
+          </div>
+          <span class="strat-foot">Открыть стратегию →</span>
+        </a>
+        <div class="strat-card">
+          <div>
+            <span class="strat-tag">Недвижимость и риелторы</span>
+            <h4>4-уровневая стратегия для риелтора</h4>
+            <p>Внутренняя разработка под рынок недвижимости бизнес-класса: ресёрч спроса, 8-недельный прототип, автоворонка и линейка услуг.</p>
+          </div>
+          <span class="strat-foot" style="color:var(--muted)">Собрано для клиента · внутренняя документация</span>
+        </div>
+      </div>
+    </div>
+
     <div class="funnel-strip rv">
       <div class="funnel-steps">
         <div class="eyebrow" style="margin-bottom:4px">Как выглядит связка от просмотра до оплаты</div>
@@ -854,41 +920,41 @@ p{margin:0;text-wrap:pretty}
 <section class="sec" id="system">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Процесс и скорость для компании</div>
-      <h2>Как я работаю: AI-контент-завод под контролем редактора</h2>
-      <p>Построила собственную систему производства контента на базе Claude Code и автоматизации. Один специалист закрывает объём и аналитику целого мини-отдела маркетинга - без потери живого голоса бренда и точности цифр.</p>
+      <div class="eyebrow">Архитектор систем и команд · Контент под ключ</div>
+      <h2>Как я работаю: архитектура маркетинга и AI-контент-завод</h2>
+      <p>Проектирую систему маркетинга под задачи бизнеса и собираю команду: от стратега и нейроконтент-мейкера до монтажёра и ботодела. Закрываю полный цикл сама или выстраиваю отдел под ключ.</p>
     </div>
 
     <div class="sys-grid rv">
       <div class="sys-card">
         <div class="sys-num">01</div>
-        <h3>Ресёрч рынка, а не догадки</h3>
-        <p>Собираю публикации конкурентов через парсинг (Apify), измеряю кратность залёта к медиане аккаунта (x3-x37) и забираю только доказанные рынком форматы и хуки.</p>
+        <h3>Стратегия за вечер на цифрах</h3>
+        <p>Ресёрч рынка и парсинг конкурентов (Apify), замер аномалий охвата (x3-x37), контент-план с плановыми цифрами, линейка мини-продуктов и флагманов.</p>
       </div>
       <div class="sys-card">
         <div class="sys-num">02</div>
-        <h3>Единый голос и фактура</h3>
-        <p>Оцифровываю Tone of Voice и смыслы продукта, вычищаю шаблонные ИИ-клише и канцелярит. Все цифры, сроки и условия проверяются по первоисточнику.</p>
+        <h3>Упаковка, TG и связка соцсетей</h3>
+        <p>Переупаковываю Telegram-каналы, лендинги и профили так, чтобы все площадки (IG, TG, YouTube, Threads, VK) работали как единая система с автопостингом.</p>
       </div>
       <div class="sys-card">
         <div class="sys-num">03</div>
-        <h3>Мультиканальность из одной идеи</h3>
-        <p>Одну сильную тему превращаю в серию под разные площадки: пост в Telegram, карусель, короткое вертикальное видео (Reels / Shorts / TikTok) и статью.</p>
+        <h3>SEO-статьи и прогрев текстами</h3>
+        <p>Пишу и настраиваю раскрутку статьями с SEO-оптимизацией (Яндекс, Дзен, блог-площадки), вычищаю нейросетевые клише и держу единый живой голос бренда.</p>
       </div>
       <div class="sys-card">
         <div class="sys-num">04</div>
-        <h3>Вертикальные видео и визуал</h3>
-        <p>Собираю сценарии и монтаж коротких роликов (включая faceless и нарезку длинных эфиров), ставлю ТЗ монтажёрам и ИИ-помощникам, делаю приёмку, серийные карусели и обложки под IG, Reels, YouTube Shorts и TikTok.</p>
+        <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
+        <p>Делаю «ленивые ролики», карусели, нарезку эфиров и тестирую хуки через пробный режим Reels (Trial Reels). Ставлю ТЗ нейроконтент-мейкерам и монтажёрам.</p>
       </div>
       <div class="sys-card">
         <div class="sys-num">05</div>
-        <h3>Автоворонки и тесты</h3>
-        <p>Настраиваю связки BotHelp и ChatPlace, собираю веб-тесты, квизы и калькуляторы с передачей параметров и интеграцией оплаты без долгого ожидания разработки.</p>
+        <h3>Лендинги, автоворонки и боты</h3>
+        <p>Собираю продающие лендинги, интерактивные тесты и калькуляторы, подключаю BotHelp, ChatPlace и приём оплат без долгого ожидания разработки.</p>
       </div>
       <div class="sys-card">
         <div class="sys-num">06</div>
-        <h3>Сквозная отчётность по воронке</h3>
-        <p>Свожу статистику Instagram, Telegram, бота, Яндекс Метрики и оплат в один отчёт: вижу, где держит контент и на каком шаге отваливаются деньги.</p>
+        <h3>Сборка команды и сквозная аналитика</h3>
+        <p>Собираю отдел маркетинга под задачи компании, налаживаю приёмку и свожу статистику соцсетей, ботов, Яндекс Метрики и продаж в еженедельный отчёт.</p>
       </div>
     </div>
 
@@ -905,47 +971,47 @@ p{margin:0;text-wrap:pretty}
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Компетенции и стек</div>
-      <h2>Что закрываю в команде</h2>
-      <p>Могу взять роль ведущего контент-маркетолога / SMM-стратега в штат или усилить конкретное направление: стратегия, Reels-трафик, Telegram-прогревы, автоворонки и аналитика.</p>
+      <h2>Что закрываю как стратег, руководитель и практик</h2>
+      <p>Могу взять роль ведущего контент-маркетолога / архитектора систем, собрать мини-отдел под задачи бизнеса или вести весь контент, SEO, лендинги и автоворонки под ключ.</p>
     </div>
 
     <div class="skills-grid rv">
       <div class="skill-box">
-        <h3>Стратегия и аналитика</h3>
+        <h3>Стратегия, команды и продуктовая линейка</h3>
         <div class="chips">
-          <span class="core">Контент-стратегия и CJM</span>
-          <span class="core">Сквозная аналитика воронок</span>
-          <span class="core">Запуски и вебинарные воронки</span>
-          <span>Анализ ЦА и лестница Ханта</span>
-          <span>Конкурентный ресёрч (outliers)</span>
-          <span>Яндекс Метрика и UTM</span>
-          <span>Упаковка продуктов и офферов</span>
+          <span class="core">Архитектура систем и воронок</span>
+          <span class="core">Сборка отдела и контент-завода</span>
+          <span class="core">Стратегия на аналитике и ресёрче</span>
+          <span>Продуктовая линейка и мини-продукты</span>
+          <span>Контент-план с цифрами</span>
+          <span>Яндекс Метрика и сквозная аналитика</span>
+          <span>Запуски и вебинарные воронки</span>
         </div>
       </div>
 
       <div class="skill-box">
-        <h3>Контент и форматы</h3>
+        <h3>Контент, SEO и все соцсети</h3>
         <div class="chips">
-          <span class="core">Telegram-каналы и клубы по подписке</span>
-          <span class="core">Reels / Shorts / TikTok</span>
-          <span class="core">Нарезка эфиров и архивов</span>
-          <span>Карусели и триггерные хуки</span>
-          <span>Сторителлинг и продающие кейсы</span>
-          <span>Статьи и рассылки (SEO / Дзен / TG)</span>
+          <span class="core">Упаковка и переупаковка Telegram</span>
+          <span class="core">Reels, Trial Reels (пробный режим)</span>
+          <span class="core">Ленивые ролики и карусели</span>
+          <span>SEO-оптимизация и раскрутка статьями</span>
+          <span>Связка IG + TG + YT + Threads + VK</span>
+          <span>Нейроконтент-мейкинг под голос бренда</span>
           <span>ТЗ и приёмка у монтажёров</span>
         </div>
       </div>
 
       <div class="skill-box">
-        <h3>Инструменты и автоматизация</h3>
+        <h3>Сайты, боты и автоматизация</h3>
         <div class="chips">
           <span class="core">Claude Code и AI-контент-завод</span>
-          <span class="core">BotHelp и ChatPlace</span>
-          <span class="core">Вайбкодинг тестов и лендингов</span>
-          <span>HTML / CSS / JS, GitHub Pages</span>
+          <span class="core">Лендинги и продвижение под ключ</span>
+          <span class="core">Автопостинг и связка каналов</span>
+          <span>BotHelp и ChatPlace</span>
+          <span>Тесты и калькуляторы (HTML / JS)</span>
           <span>Продамус / приём оплат</span>
-          <span>Apify (парсинг трендов)</span>
-          <span>Remotion и монтаж видео</span>
+          <span>Apify (парсинг трендов) и Remotion</span>
         </div>
       </div>
     </div>
