@@ -355,13 +355,14 @@ p{margin:0;text-wrap:pretty}
 .strat-preview-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
 .strat-preview-body h4{font-family:var(--display);font-size:18px;font-weight:800;margin:6px 0 8px;color:var(--ink)}
 .strat-preview-body p{font-size:14px;color:var(--muted);line-height:1.5;margin-bottom:14px}
-.strat-list{display:flex;flex-direction:column;border-top:1px solid var(--dark-line)}
+.strat-list{display:flex;flex-direction:column;background:var(--dark);border-radius:22px;padding:8px 10px;border:1px solid var(--dark-line);justify-content:center}
 .strat-item{
   display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;
-  padding:14px 12px;border-bottom:1px solid var(--dark-line);cursor:pointer;
+  padding:13px 12px;border-bottom:1px solid var(--dark-line);cursor:pointer;
   background:transparent;border-left:3px solid transparent;text-align:left;transition:.18s;color:#FAF6EC;
 }
-.strat-item:hover,.strat-item.on{background:rgba(255,255,255,.06);border-left-color:var(--gold-soft)}
+.strat-item:last-child{border-bottom:0}
+.strat-item:hover,.strat-item.on{background:rgba(255,255,255,.07);border-left-color:var(--gold-soft);border-radius:10px}
 .strat-item em{font-family:var(--display);font-style:normal;font-size:15px;font-weight:800;color:var(--gold-soft)}
 .strat-item b{display:block;font-size:14.5px;font-weight:700;color:#FAF6EC}
 .strat-item span{display:block;font-size:12px;color:var(--dark-muted);margin-top:2px}
@@ -513,11 +514,11 @@ p{margin:0;text-wrap:pretty}
   <div class="nav-in">
     <a class="brand" href="#top"><i></i><span>Елена Курскова</span></a>
     <div class="nav-links">
-      <a href="#cases">Кейсы и цифры</a>
-      <a href="#demos">Живые воронки</a>
-      <a href="#system">AI-конвейер</a>
-      <a href="#skills">Навыки</a>
       <a href="#experience">Опыт</a>
+      <a href="#system">Система и контент</a>
+      <a href="#vibecoding">Вайбкодинг</a>
+      <a href="#cases">Кейсы и деньги</a>
+      <a href="#skills">Навыки и границы</a>
       <a href="#contact">Контакты</a>
     </div>
     <button class="btn-print" type="button" onclick="window.print()" title="Сохранить как PDF">
@@ -536,7 +537,7 @@ p{margin:0;text-wrap:pretty}
         <p class="hero-lead">Предприниматель с 20-летним стажем, более 6 лет в контент-маркетинге, SMM и продюсировании. Более 50 проектов и автоворонок только за 1 год, а всего с моей помощью с нуля стартовали свыше 1 000 экспертов. Строю всю связку: от стратегии на аналитике рынка, Reels (включая пробный режим), каруселей и SEO-статей до лендингов, чат-ботов, сборки команды и отчётов по конверсиям.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#cases">Смотреть кейсы и цифры</a>
-          <a class="btn btn-ghost" href="#demos">Видео и живые воронки</a>
+          <a class="btn btn-ghost" href="#system">Как устроена система</a>
         </div>
         <div class="meta-row">
           <div class="meta-item"><small>Бизнес и опыт</small><b>20+ лет в деле · 6+ в SMM</b></div>
@@ -585,11 +586,364 @@ p{margin:0;text-wrap:pretty}
   </div>
 </header>
 
-<section class="sec" id="cases">
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Опыт и бэкграунд</div>
+      <h2>Почему я говорю языком бизнеса, продаж и конверсий</h2>
+    </div>
+
+    <div class="bio-grid rv">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">20+ лет<br>в бизнесе</div>
+          <div>
+            <h3>Предприниматель, контент-маркетолог, продюсер</h3>
+            <p>Более 20 лет предпринимательского стажа и 6+ лет в контент-маркетинге и онлайн-запусках. С моей помощью с нуля стартовали больше 1 000 экспертов - от упаковки продукта и первых подписчиков до запусков на миллионы рублей.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Ранее<br>B2B / SaaS</div>
+          <div>
+            <h3>Продажи IT / облачных продуктов и работа с разработкой</h3>
+            <p>Продажи и продвижение SaaS-сервисов для ресторанного бизнеса и систем идентификации Wi-Fi в плотной связке с IT-командами. Свободно понимаю техническую логику воронок, ботов, Метрики и интеграций.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Свой бизнес<br>оффлайн</div>
+          <div>
+            <h3>Управление собственными ресторанами (г. Владимир)</h3>
+            <p>Полное понимание экономики проекта: стоимость привлечения клиента, средний чек, окупаемость и ответственность за реальную выручку в кассе.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Образование<br>2 высших</div>
+          <div>
+            <h3>Юридическое и управление персоналом</h3>
+            <p>Аккуратность с рекламными ограничениями, договорами, проверкой фактов и выстраиванием системной работы команды или подрядчиков.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="trust-card">
+        <div class="trust-head">
+          <img src="img/elena.jpg" alt="Елена Курскова - ч/б портрет">
+          <div>
+            <h3>Первые 2 недели на новой позиции</h3>
+            <p style="font-size:13px;color:var(--muted)">Что делаю сразу после выхода в проект</p>
+          </div>
+        </div>
+        <ul class="trust-list">
+          <li><b>Дни 1-3 - аудит по фактам:</b> снимаю цифры текущих площадок, воронок, конверсий и аномалий у конкурентов, нахожу главную точку утечки лидов</li>
+          <li><b>Дни 4-7 - система и быстрые тесты:</b> собираю рубрикатор, настраиваю контент-конвейер (ролики / посты / карусели) и первую точку захвата аудитории (кодовое слово / тест / бот)</li>
+          <li><b>Неделя 2 - первые замеры и оптимизация:</b> показываю прозрачный отчёт «охват → переходы → лиды → продажи / % конверсии» и масштабирую то, что дало лучший отклик</li>
+          <li><b>Честность и NDA:</b> не рисую «воздушных» цифр, разделяю факты и гипотезы, строго соблюдаю конфиденциальность клиентов</li>
+        </ul>
+        <div class="trust-note">
+          <b>Готова к созвону или тестовому:</b> могу уже на первой встрече показать, где теряются заявки в текущей контент-воронке.
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec sec-alt" id="system">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Логика работы · От анализа к производству контента</div>
+      <h2>Этапы 1-2: от аналитики и стратегии до контента в Instagram, Telegram, YouTube и Дзен</h2>
+      <p>Не начинаю с хаотичных съёмок. Сначала провожу аудит и собираю стратегию на цифрах рынка, затем адаптирую линейку продуктов, переупаковываю площадки и запускаю все форматы контента.</p>
+    </div>
+
+    <div style="margin-bottom:14px">
+      <div class="eyebrow">Шаг 1 · Стратсессия, аудит и стратегия за вечер (переключите нишу или откройте)</div>
+    </div>
+    <div class="strat-stage rv" id="strat-stage">
+        <div class="strat-preview">
+          <div>
+            <div class="strat-browser-bar"><i></i><i></i><i></i><span style="margin-left:6px" id="sp-url">kursk-24.github.io/krasota-strategiya/</span></div>
+            <div class="strat-preview-img"><img id="sp-img" src="img/strat-krasota.jpg" alt="Стартовый экран стратегии Красота Маркет"></div>
+          </div>
+          <div class="strat-preview-body">
+            <span class="strat-preview-tag" id="sp-tag">Красота и маркетплейс</span>
+            <h4 id="sp-title">Стратегия «Красота Маркет»</h4>
+            <p id="sp-desc">Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.</p>
+            <a class="btn btn-primary" id="sp-link" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">Открыть живую стратегию →</a>
+          </div>
+        </div>
+        <div class="strat-list" role="tablist" aria-label="Выбор стратегии">
+          <div class="strat-item on" data-url="https://kursk-24.github.io/krasota-strategiya/" data-host="kursk-24.github.io/krasota-strategiya/" data-img="img/strat-krasota.jpg" data-tag="Красота и маркетплейс" data-title="Стратегия «Красота Маркет»" data-desc="Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.">
+            <em>01</em><div><b>Стратегия «Красота Маркет»</b><span>Красота и маркетплейс</span></div>
+            <a class="strat-ext" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+          <div class="strat-item" data-url="https://kursk-24.github.io/gribova-strategiya/" data-host="kursk-24.github.io/gribova-strategiya/" data-img="img/strat-gribova.jpg" data-tag="Красота и трихология" data-title="Стратегия Арины Грибовой" data-desc="Контент-завод на нейронках: план до 8 единиц в день, форматы роликов и два лид-магнита.">
+            <em>02</em><div><b>Стратегия Арины Грибовой</b><span>Красота и трихология</span></div>
+            <a class="strat-ext" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+          <div class="strat-item" data-url="https://kursk-24.github.io/kochkin-strategiya/" data-host="kursk-24.github.io/kochkin-strategiya/" data-img="img/strat-kochkin.jpg" data-tag="Коучинг и обучение" data-title="«Завод горящих глаз» (Павел Кочкин)" data-desc="Вход в воронку из Reels, разбор сегментов аудитории и маршрут от охватов к основному продукту.">
+            <em>03</em><div><b>«Завод горящих глаз» (Павел Кочкин)</b><span>Коучинг и обучение</span></div>
+            <a class="strat-ext" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+          <div class="strat-item" data-url="https://kursk-24.github.io/hutorok-strategiya/" data-host="kursk-24.github.io/hutorok-strategiya/" data-img="img/strat-hutorok.jpg" data-tag="HoReCa + онлайн-продукт" data-title="Кафе «Хуторок» и Оксана Штейнборн" data-desc="Контент-завод в два шага: привлечение трафика в заведение и сборка онлайн-продукта на этой базе.">
+            <em>04</em><div><b>Кафе «Хуторок» и Оксана Штейнборн</b><span>HoReCa + онлайн-продукт</span></div>
+            <a class="strat-ext" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+          <div class="strat-item" data-url="https://kursk-24.github.io/taropsihologiya-kp/" data-host="kursk-24.github.io/taropsihologiya-kp/" data-img="img/strat-taro.jpg" data-tag="Онлайн-школа и психология" data-title="Елизавета · Таропсихология" data-desc="Готовая стратегия и коммерческое предложение с разбивкой по продуктовой линейке, трафику и воронке.">
+            <em>05</em><div><b>Елизавета · Таропсихология</b><span>Онлайн-школа и психология</span></div>
+            <a class="strat-ext" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+          <div class="strat-item" data-url="nedvizhimost-strategiya.html" data-host="portfolio-kurskova/nedvizhimost-strategiya.html" data-img="img/strat-nedvizh.jpg" data-tag="Недвижимость и риелторы" data-title="4-уровневая стратегия для риелтора" data-desc="Разработка под рынок недвижимости бизнес-класса: ресёрч спроса, 8-недельный прототип, контент-план и воронка.">
+            <em>06</em><div><b>4-уровневая стратегия для риелтора</b><span>Недвижимость и риелторы</span></div>
+            <a class="strat-ext" href="nedvizhimost-strategiya.html" target="_blank" rel="noopener" title="Открыть">↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div style="margin-top:42px;margin-bottom:12px">
+      <div class="eyebrow">Шаг 2 · Продуктовая линейка, переупаковка соцсетей, SEO, таргет и форматы</div>
+    </div>
+    <div class="ledger-grid rv">
+      <div class="ledger-item">
+        <div class="ledger-num">01</div>
+        <div>
+          <h3>Стратсессия с аудитом и стратегия за вечер</h3>
+          <p>Аудит воронки, ресёрч рынка и парсинг конкурентов (Apify), замер аномалий охвата (x3-x37), контент-план с цифрами, линейка мини-продуктов и флагманов.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">02</div>
+        <div>
+          <h3>Упаковка, TG и связка всех соцсетей</h3>
+          <p>Переупаковываю Telegram-каналы, лендинги и профили так, чтобы все площадки (IG, TG, YouTube, Threads, VK) работали как единая система с автопостингом.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">03</div>
+        <div>
+          <h3>SEO-статьи, таргет и посевы под бюджет</h3>
+          <p>Раскрутка SEO-статьями (Яндекс, Дзен) + работа со своими проверенными таргетологами под отдельный бюджет (Telegram Ads, посевы TGStat, Яндекс Директ и ВК).</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">04</div>
+        <div>
+          <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
+          <p>Делаю «ленивые ролики», карусели, нарезку эфиров и тестирую хуки через пробный режим Reels (Trial Reels). Ставлю ТЗ нейроконтент-мейкерам и монтажёрам.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">05</div>
+        <div>
+          <h3>Веб-кодинг: лендинги, меню и интерактив</h3>
+          <p>Умею в веб-кодинг: без проблем собираю лендинги, интерактивные меню, тесты и калькуляторы, подключаю BotHelp, ChatPlace и оплаты без ожидания программистов.</p>
+        </div>
+      </div>
+      <div class="ledger-item">
+        <div class="ledger-num">06</div>
+        <div>
+          <h3>Сборка контент-команды и аналитика</h3>
+          <p>Собираю отдел маркетинга (без отдела продаж и CRM), налаживаю приёмку и свожу статистику соцсетей, ботов, Яндекс Метрики и оплат в отчёт.</p>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="vid-wrap rv" style="margin-top:34px">
+      <div class="eyebrow">Примеры форматов контента: динамичный Reels, Faceless / Trial Reels и карусели</div>
+      <div class="vid-grid">
+        <div class="vid-card">
+          <video src="img/reel-sreda.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Динамичный Reels (свой бренд)</b>15 склеек по 0,6 с., заголовок под тест и воронку кодового слова</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/reel-client.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Faceless-рилс для клиента</b>Тёмная эстетика, триггерный хук на удержание и перевод в комментарии</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/ka1.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Анимированный слайд #1</b>Моушн-подача для каруселей и обложек под сохранения</div>
+        </div>
+        <div class="vid-card">
+          <video src="img/ka2.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="vid-cap"><b>Анимированный слайд #2</b>Визуальный акцент под воронку и единый стиль ленты</div>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+
+<section class="sec sec-dark" id="vibecoding">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Этап 3 · Вайбкодинг (веб-кодинг) и воронки без программистов</div>
+      <h2>Лендинги, интерактивные тесты, калькуляторы и меню</h2>
+      <p>Моё главное отличие от классического SMM-специалиста: сама верстаю стартовые страницы и сложную механику внутри, подключаю чат-боты и оплаты и свожу каждый шаг в Яндекс Метрику.</p>
+    </div>
+
+    <div class="prod-wrap rv">
+      <div class="eyebrow">Живые стартовые экраны, веб-кодинг и механика внутри (можно открыть и пройти)</div>
+      <div class="prod-grid">
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener"><img src="img/shot-karma.jpg" alt="Интерактивный калькулятор Карма 2027"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Оксана Смирнова · Интерактив</span>
+            <h4>«Карма 2027» · Персональная задача года</h4>
+            <p>Расчёт по дате рождения (лунные узлы и Сатурн): открывает задачу 2027 года в деньгах, карьере, отношениях и переводит в продукт.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener"><img src="img/shot-trevoga.jpg" alt="Интерактивный тест Тревога 2027"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Оксана Смирнова · Интерактив (82,8% доходимость)</span>
+            <h4>«Тревога / Код спокойствия 2027»</h4>
+            <p>Калькулятор по дате и времени рождения + выбору тревоги: бесплатно открывает разбор одной сферы и ведёт на оплату и в бот.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener"><img src="img/shot-inna.jpg" alt="Тест психолога Инны Миррев Почему он не пишет первым"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Инна Миррев · Тест для психолога</span>
+            <h4>«Почему он не пишет первым?»</h4>
+            <p>7 вопросов в живом стиле + диагностика по методу «Архитектура выбора», бонус-совет и воронка в закрытый клуб с таймером и Продамусом.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-money.jpg" alt="Денежный код Наталья Кравченко"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Кравченко · Нумерология</span>
+            <h4>«Рассчитай свой денежный код»</h4>
+            <p>Мгновенный расчёт 4 цифр по дате рождения прямо в браузере (метод «Матрица судьбы»), пример разбора и перевод в личную работу.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-love.jpg" alt="Совместимость Код любви Наталья Кравченко"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Кравченко · Парный расчёт</span>
+            <h4>«Код любви» · Совместимость по 2 датам</h4>
+            <p>Ввод дат обоих партнёров и разбор: на чём держится союз, что его разрушает и в каком направлении идут отношения.</p>
+          </div>
+          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
+        </article>
+
+        <article class="icard">
+          <a class="icard-img" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener"><img src="img/shot-shakirova-landing.jpg" alt="Лендинг и интерактив Натальи Шакировой"></a>
+          <div class="icard-body">
+            <span class="icard-tag">Наталья Шакирова · Лендинг + интерактив</span>
+            <h4>Лендинг разборов и «Прогноз на месяц»</h4>
+            <p>Премиальный лендинг «Не гадание, а точный аудит жизни» с продуктами и интерактивным расчётом на базе реальных эфемерид.</p>
+          </div>
+          <div class="icard-foot">
+            <a class="icard-link" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener">Лендинг →</a>
+            <a class="icard-link" href="https://kursk-24.github.io/prognoz-shakirova/" target="_blank" rel="noopener">Интерактив прогноза →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    
+    
+    <div style="margin-top:32px;margin-bottom:10px">
+      <div class="eyebrow">Ещё 4 отраслевых интерактива (открываются по клику)</div>
+    </div>
+    <div class="link-ledger rv">
+      <a class="ll-row" href="https://kursk-24.github.io/diagnostika-krug/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Маркетинг и бизнес</span><b>Диагностика системы продаж «Круг»</b><small>31 вопрос по 8 блокам бизнеса с мгновенной оценкой слабых мест</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/sila-voli-test/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Обучение и саморазвитие</span><b>Тест-диагностика «Сила воли и цели»</b><small>Лид-магнит для Telegram-воронки с персональным результатом</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/test-zhelezo/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">Нутрициология и здоровье</span><b>Экспресс-тест для клиники / нутрициолога</b><small>Быстрая самодиагностика симптомов с переводом в мини-продукт</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+      <a class="ll-row" href="https://kursk-24.github.io/vahta-podmoskovie/" target="_blank" rel="noopener">
+        <div><span class="ll-niche">HR и рекрутинг</span><b>Калькулятор дохода для найма персонала</b><small>Расчёт заработка за смену/вахту и перевод сразу в отклик</small></div>
+        <span class="ll-arr">↗</span>
+      </a>
+    </div>
+
+    <div class="funnel-strip rv">
+      <div class="funnel-steps">
+        <div class="eyebrow" style="margin-bottom:4px">Как выглядит связка от просмотра до оплаты</div>
+        <div class="f-step"><em>1</em><div><b>Охват в ленте</b><span>Reels или карусель с триггерным хуком из анализа конкурентов</span></div></div>
+        <div class="f-step"><em>2</em><div><b>Кодовое слово в комментариях</b><span>Буст алгоритмов + мгновенный автоответ в директ</span></div></div>
+        <div class="f-step"><em>3</em><div><b>Бот и интерактив</b><span>Перевод в Telegram-бот, тест/калькулятор и прогрев к покупке</span></div></div>
+        <div class="f-step"><em>4</em><div><b>Аналитика в Метрике</b><span>Замер конверсии каждого экрана: открытие → расчёт → тариф → оплата</span></div></div>
+      </div>
+
+      <div class="funnel-shots">
+        <figure class="shot" data-cap="Шаг 1-2: кодовое слово под роликом и мгновенный автоответ в директ с приглашением в бот">
+          <div class="shot-img"><img src="img/funnel-komment.jpg" alt="Кодовое слово и автоответ"></div>
+          <figcaption><b>1. Кодовое слово</b>Автоответ в директ</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Шаг 3: прогревающий старт в Telegram-боте и кнопка входа в интерактивный лид-магнит">
+          <div class="shot-img"><img src="img/funnel-bot.jpg" alt="Telegram-бот"></div>
+          <figcaption><b>2. Telegram-бот</b>Доставка и прогрев</figcaption>
+        </figure>
+        <figure class="shot" data-cap="Шаг 4: готовый пост в Telegram-канале с рейтингом и переводом к бесплатному подарку и продукту">
+          <div class="shot-img"><img src="img/funnel-tg.jpg" alt="Пост в Telegram-канале"></div>
+          <figcaption><b>3. Прогрев в TG</b>Перевод на продукт</figcaption>
+        </figure>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="sec" id="reports">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Этап 4 · Прозрачная аналитика и план/факт</div>
+      <h2>Как выглядят отчёты SMM и маркетолога</h2>
+      <p>Сводим охваты, стоимость лида, ROMI и причины отказов в понятные таблицы для руководителя и клиента.</p>
+    </div>
+    <div class="rep-wrap rv" style="margin-top:0">
+      <div class="eyebrow">Примеры форматов отчётов для руководителя и клиента (заполняем под ваш проект)</div>
+      <div class="rep-stage" id="rep-stage">
+        <div class="rep-info">
+          <div class="rep-tabs" role="tablist">
+            <button type="button" class="rep-tab on" data-img="img/report-smm.png" data-title="Отчёт SMM-специалиста (формат)" data-desc="Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка." data-b1="Подписчики, чистый прирост, охват и ER%" data-b2="Медиана просмотров по Reels, каруселям и постам" data-b3="Посевы у блогеров, цена заявки и цена записи" data-cap="Образец отчёта SMM-специалиста">Отчёт SMM</button>
+            <button type="button" class="rep-tab" data-img="img/report-marketolog-1.png" data-title="Отчёт маркетолога · Деньги и ROMI" data-desc="Финансовая панель для руководителя: связь рекламного бюджета с кассой и допустимая цена привлечения клиента." data-b1="План/факт по заявкам, новым клиентам и выручке" data-b2="ROMI, ДРР, средний чек и доля повторных покупок" data-b3="Порог окупаемости: сколько можно платить за клиента" data-cap="Образец отчёта маркетолога (финансы и ROMI)">Маркетолог · Деньги</button>
+            <button type="button" class="rep-tab" data-img="img/report-marketolog-2.png" data-title="Отчёт маркетолога · Каналы и воронка" data-desc="Сравнение всех источников трафика и разбор потерь на каждом шаге: от заявки и созвона до оплаты и отказов." data-b1="Заявки, оплаты, выручка и ROMI по каждому каналу (Reels, TG, VK, Директ)" data-b2="Конверсия воронки: заявка → созвон → оплата" data-b3="Разбор причин отказов («почему не купили»)" data-cap="Образец отчёта маркетолога (каналы и причины отказов)">Маркетолог · Каналы</button>
+          </div>
+          <h3 id="rp-title">Отчёт SMM-специалиста (формат)</h3>
+          <p id="rp-desc">Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка.</p>
+          <ul class="rep-bullets" id="rp-bullets">
+            <li>Подписчики, чистый прирост, охват и ER%</li>
+            <li>Медиана просмотров по Reels, каруселям и постам</li>
+            <li>Посевы у блогеров, цена заявки и цена записи</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="rp-zoom">Открыть таблицу крупно ↗</button>
+        </div>
+        <div class="rep-screen shot" id="rp-shot" data-cap="Образец отчёта SMM-специалиста">
+          <img id="rp-img" src="img/report-smm.png" alt="Образец формата отчёта SMM и маркетолога">
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+<section class="sec sec-alt" id="cases">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Язык цифр, воронок и конверсий</div>
-      <h2>Кейсы: подписчики, переходы, продажи и проценты конверсии</h2>
+      <h2>Результат у клиентов: сколько это приносит денег, подписчиков и конверсий</h2>
       <p>Не считаю работу сделанной «просто за посты». Показываю реальную экономику проектов: сколько пришло трафика, какая доля вошла в воронку и что это принесло в деньгах.</p>
     </div>
 
@@ -825,318 +1179,14 @@ p{margin:0;text-wrap:pretty}
       </article>
     </div>
   </div>
-</section>
 
-<section class="sec sec-dark" id="demos">
+<section class="sec" id="skills">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Можно открыть, посмотреть и потыкать прямо сейчас</div>
-      <h2>Видео-примеры, упакованные продукты и живые автоворонки</h2>
-      <p>Моё главное отличие от классического SMM-специалиста: я не ограничиваюсь картинками. Сама монтирую вертикальные видео (или ставлю ТЗ команде), упаковываю мини-продукты и собираю интерактивные тесты и калькуляторы с передачей в бот и Метрику.</p>
-    </div>
-
-    <div class="vid-wrap rv" style="margin-top:0">
-      <div class="eyebrow">Живые вертикальные видео и анимация (включаются прямо на странице)</div>
-      <div class="vid-grid">
-        <div class="vid-card">
-          <video src="img/reel-sreda.mp4" controls muted playsinline preload="metadata"></video>
-          <div class="vid-cap"><b>Динамичный Reels (свой бренд)</b>15 склеек по 0,6 с., заголовок под тест и воронку кодового слова</div>
-        </div>
-        <div class="vid-card">
-          <video src="img/reel-client.mp4" controls muted playsinline preload="metadata"></video>
-          <div class="vid-cap"><b>Faceless-рилс для клиента</b>Тёмная эстетика, триггерный хук на удержание и перевод в комментарии</div>
-        </div>
-        <div class="vid-card">
-          <video src="img/ka1.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="vid-cap"><b>Анимированный слайд #1</b>Моушн-подача для каруселей и обложек под сохранения</div>
-        </div>
-        <div class="vid-card">
-          <video src="img/ka2.mp4" autoplay muted loop playsinline preload="metadata"></video>
-          <div class="vid-cap"><b>Анимированный слайд #2</b>Визуальный акцент под воронку и единый стиль ленты</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="prod-wrap rv">
-      <div class="eyebrow">Живые стартовые экраны, веб-кодинг и механика внутри (можно открыть и пройти)</div>
-      <div class="prod-grid">
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener"><img src="img/shot-karma.jpg" alt="Интерактивный калькулятор Карма 2027"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Оксана Смирнова · Интерактив</span>
-            <h4>«Карма 2027» · Персональная задача года</h4>
-            <p>Расчёт по дате рождения (лунные узлы и Сатурн): открывает задачу 2027 года в деньгах, карьере, отношениях и переводит в продукт.</p>
-          </div>
-          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/karma-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
-        </article>
-
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener"><img src="img/shot-trevoga.jpg" alt="Интерактивный тест Тревога 2027"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Оксана Смирнова · Интерактив (82,8% доходимость)</span>
-            <h4>«Тревога / Код спокойствия 2027»</h4>
-            <p>Калькулятор по дате и времени рождения + выбору тревоги: бесплатно открывает разбор одной сферы и ведёт на оплату и в бот.</p>
-          </div>
-          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/trevoga-2027/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
-        </article>
-
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener"><img src="img/shot-inna.jpg" alt="Тест психолога Инны Миррев Почему он не пишет первым"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Инна Миррев · Тест для психолога</span>
-            <h4>«Почему он не пишет первым?»</h4>
-            <p>7 вопросов в живом стиле + диагностика по методу «Архитектура выбора», бонус-совет и воронка в закрытый клуб с таймером и Продамусом.</p>
-          </div>
-          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
-        </article>
-
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-money.jpg" alt="Денежный код Наталья Кравченко"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Наталья Кравченко · Нумерология</span>
-            <h4>«Рассчитай свой денежный код»</h4>
-            <p>Мгновенный расчёт 4 цифр по дате рождения прямо в браузере (метод «Матрица судьбы»), пример разбора и перевод в личную работу.</p>
-          </div>
-          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-denezhnyj-kod/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
-        </article>
-
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener"><img src="img/shot-kravchenko-love.jpg" alt="Совместимость Код любви Наталья Кравченко"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Наталья Кравченко · Парный расчёт</span>
-            <h4>«Код любви» · Совместимость по 2 датам</h4>
-            <p>Ввод дат обоих партнёров и разбор: на чём держится союз, что его разрушает и в каком направлении идут отношения.</p>
-          </div>
-          <div class="icard-foot"><a class="icard-link" href="https://kursk-24.github.io/kod-lyubvi-sovmestimost/" target="_blank" rel="noopener">Открыть интерактив →</a></div>
-        </article>
-
-        <article class="icard">
-          <a class="icard-img" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener"><img src="img/shot-shakirova-landing.jpg" alt="Лендинг и интерактив Натальи Шакировой"></a>
-          <div class="icard-body">
-            <span class="icard-tag">Наталья Шакирова · Лендинг + интерактив</span>
-            <h4>Лендинг разборов и «Прогноз на месяц»</h4>
-            <p>Премиальный лендинг «Не гадание, а точный аудит жизни» с продуктами и интерактивным расчётом на базе реальных эфемерид.</p>
-          </div>
-          <div class="icard-foot">
-            <a class="icard-link" href="https://kursk-24.github.io/shakirova-astrolog/" target="_blank" rel="noopener">Лендинг →</a>
-            <a class="icard-link" href="https://kursk-24.github.io/prognoz-shakirova/" target="_blank" rel="noopener">Интерактив прогноза →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div style="margin-top:34px;margin-bottom:12px">
-      <div class="eyebrow">Ещё 6 живых интерактивных воронок (открываются по клику)</div>
-    </div>
-    <div class="link-ledger rv">
-      <a class="ll-row" href="https://kursk-24.github.io/diagnostika-krug/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Маркетинг и бизнес</span><b>Диагностика системы продаж «Круг»</b><small>31 вопрос по 8 блокам бизнеса с мгновенной оценкой слабых мест</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/inna-ne-pishet-pervym/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Психология и клуб</span><b>Тест-воронка с оплатой в закрытый клуб</b><small>7 вопросов, разбор сценария, таймер цены и Продамус</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/sila-voli-test/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Обучение и саморазвитие</span><b>Тест-диагностика «Сила воли и цели»</b><small>Лид-магнит для Telegram-воронки с персональным результатом</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/test-zhelezo/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Нутрициология и здоровье</span><b>Экспресс-тест для клиники / нутрициолога</b><small>Быстрая самодиагностика симптомов с переводом в мини-продукт</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/vahta-podmoskovie/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">HR и рекрутинг</span><b>Калькулятор дохода для найма персонала</b><small>Расчёт заработка за смену/вахту и перевод сразу в отклик</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-      <a class="ll-row" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener">
-        <div><span class="ll-niche">Бьюти и онлайн-курсы</span><b>Стратегия трихолога + 2 лид-магнита</b><small>Разбор воронки, контент-ритм и два теста под разные сегменты</small></div>
-        <span class="ll-arr">↗</span>
-      </a>
-    </div>
-
-    <div style="margin-top:38px">
-      <div class="eyebrow">Стратегия за вечер на аналитике рынка и ресёрче</div>
-      <h3 style="font-family:var(--display);font-size:clamp(18px,2.4vw,24px);margin-top:4px;color:#FAF6EC">Интерактивная витрина стратегий: переключите нишу или откройте страницу</h3>
-      <p style="font-size:14.5px;color:var(--dark-muted);max-width:74ch;margin-top:6px">От идеи до документа с анализом конкурентов, планом по цифрам, мини-продуктами и схемой воронки. Выберите проект справа, чтобы увидеть стартовый экран.</p>
-      <div class="strat-stage rv" id="strat-stage">
-        <div class="strat-preview">
-          <div>
-            <div class="strat-browser-bar"><i></i><i></i><i></i><span style="margin-left:6px" id="sp-url">kursk-24.github.io/krasota-strategiya/</span></div>
-            <div class="strat-preview-img"><img id="sp-img" src="img/strat-krasota.jpg" alt="Стартовый экран стратегии Красота Маркет"></div>
-          </div>
-          <div class="strat-preview-body">
-            <span class="strat-preview-tag" id="sp-tag">Красота и маркетплейс</span>
-            <h4 id="sp-title">Стратегия «Красота Маркет»</h4>
-            <p id="sp-desc">Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.</p>
-            <a class="btn btn-primary" id="sp-link" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener">Открыть живую стратегию →</a>
-          </div>
-        </div>
-        <div class="strat-list" role="tablist" aria-label="Выбор стратегии">
-          <div class="strat-item on" data-url="https://kursk-24.github.io/krasota-strategiya/" data-host="kursk-24.github.io/krasota-strategiya/" data-img="img/strat-krasota.jpg" data-tag="Красота и маркетплейс" data-title="Стратегия «Красота Маркет»" data-desc="Маркетинг и контент-завод для бьюти-проекта: позиционирование, смыслы и система публикаций.">
-            <em>01</em><div><b>Стратегия «Красота Маркет»</b><span>Красота и маркетплейс</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/krasota-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/gribova-strategiya/" data-host="kursk-24.github.io/gribova-strategiya/" data-img="img/strat-gribova.jpg" data-tag="Красота и трихология" data-title="Стратегия Арины Грибовой" data-desc="Контент-завод на нейронках: план до 8 единиц в день, форматы роликов и два лид-магнита.">
-            <em>02</em><div><b>Стратегия Арины Грибовой</b><span>Красота и трихология</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/gribova-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/kochkin-strategiya/" data-host="kursk-24.github.io/kochkin-strategiya/" data-img="img/strat-kochkin.jpg" data-tag="Коучинг и обучение" data-title="«Завод горящих глаз» (Павел Кочкин)" data-desc="Вход в воронку из Reels, разбор сегментов аудитории и маршрут от охватов к основному продукту.">
-            <em>03</em><div><b>«Завод горящих глаз» (Павел Кочкин)</b><span>Коучинг и обучение</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/kochkin-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/hutorok-strategiya/" data-host="kursk-24.github.io/hutorok-strategiya/" data-img="img/strat-hutorok.jpg" data-tag="HoReCa + онлайн-продукт" data-title="Кафе «Хуторок» и Оксана Штейнборн" data-desc="Контент-завод в два шага: привлечение трафика в заведение и сборка онлайн-продукта на этой базе.">
-            <em>04</em><div><b>Кафе «Хуторок» и Оксана Штейнборн</b><span>HoReCa + онлайн-продукт</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/hutorok-strategiya/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="https://kursk-24.github.io/taropsihologiya-kp/" data-host="kursk-24.github.io/taropsihologiya-kp/" data-img="img/strat-taro.jpg" data-tag="Онлайн-школа и психология" data-title="Елизавета · Таропсихология" data-desc="Готовая стратегия и коммерческое предложение с разбивкой по продуктовой линейке, трафику и воронке.">
-            <em>05</em><div><b>Елизавета · Таропсихология</b><span>Онлайн-школа и психология</span></div>
-            <a class="strat-ext" href="https://kursk-24.github.io/taropsihologiya-kp/" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-          <div class="strat-item" data-url="nedvizhimost-strategiya.html" data-host="portfolio-kurskova/nedvizhimost-strategiya.html" data-img="img/strat-nedvizh.jpg" data-tag="Недвижимость и риелторы" data-title="4-уровневая стратегия для риелтора" data-desc="Разработка под рынок недвижимости бизнес-класса: ресёрч спроса, 8-недельный прототип, контент-план и воронка.">
-            <em>06</em><div><b>4-уровневая стратегия для риелтора</b><span>Недвижимость и риелторы</span></div>
-            <a class="strat-ext" href="nedvizhimost-strategiya.html" target="_blank" rel="noopener" title="Открыть">↗</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="funnel-strip rv">
-      <div class="funnel-steps">
-        <div class="eyebrow" style="margin-bottom:4px">Как выглядит связка от просмотра до оплаты</div>
-        <div class="f-step"><em>1</em><div><b>Охват в ленте</b><span>Reels или карусель с триггерным хуком из анализа конкурентов</span></div></div>
-        <div class="f-step"><em>2</em><div><b>Кодовое слово в комментариях</b><span>Буст алгоритмов + мгновенный автоответ в директ</span></div></div>
-        <div class="f-step"><em>3</em><div><b>Бот и интерактив</b><span>Перевод в Telegram-бот, тест/калькулятор и прогрев к покупке</span></div></div>
-        <div class="f-step"><em>4</em><div><b>Аналитика в Метрике</b><span>Замер конверсии каждого экрана: открытие → расчёт → тариф → оплата</span></div></div>
-      </div>
-
-      <div class="funnel-shots">
-        <figure class="shot" data-cap="Шаг 1-2: кодовое слово под роликом и мгновенный автоответ в директ с приглашением в бот">
-          <div class="shot-img"><img src="img/funnel-komment.jpg" alt="Кодовое слово и автоответ"></div>
-          <figcaption><b>1. Кодовое слово</b>Автоответ в директ</figcaption>
-        </figure>
-        <figure class="shot" data-cap="Шаг 3: прогревающий старт в Telegram-боте и кнопка входа в интерактивный лид-магнит">
-          <div class="shot-img"><img src="img/funnel-bot.jpg" alt="Telegram-бот"></div>
-          <figcaption><b>2. Telegram-бот</b>Доставка и прогрев</figcaption>
-        </figure>
-        <figure class="shot" data-cap="Шаг 4: готовый пост в Telegram-канале с рейтингом и переводом к бесплатному подарку и продукту">
-          <div class="shot-img"><img src="img/funnel-tg.jpg" alt="Пост в Telegram-канале"></div>
-          <figcaption><b>3. Прогрев в TG</b>Перевод на продукт</figcaption>
-        </figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="system">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Архитектор систем и команд · Контент под ключ</div>
-      <h2>Как я работаю: стратсессия, веб-кодинг и AI-контент-завод</h2>
-      <p>Провожу стратсессии с аудитом, проектирую систему маркетинга и собираю команду контент-завода (плюс работа с таргетологами). Отвечаю за трафик, контент и заявки: CRM-системы, скрипты и регламенты отдела продаж не внедряю.</p>
-    </div>
-
-    <div class="ledger-grid rv">
-      <div class="ledger-item">
-        <div class="ledger-num">01</div>
-        <div>
-          <h3>Стратсессия с аудитом и стратегия за вечер</h3>
-          <p>Аудит воронки, ресёрч рынка и парсинг конкурентов (Apify), замер аномалий охвата (x3-x37), контент-план с цифрами, линейка мини-продуктов и флагманов.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">02</div>
-        <div>
-          <h3>Упаковка, TG и связка всех соцсетей</h3>
-          <p>Переупаковываю Telegram-каналы, лендинги и профили так, чтобы все площадки (IG, TG, YouTube, Threads, VK) работали как единая система с автопостингом.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">03</div>
-        <div>
-          <h3>SEO-статьи, таргет и посевы под бюджет</h3>
-          <p>Раскрутка SEO-статьями (Яндекс, Дзен) + работа со своими проверенными таргетологами под отдельный бюджет (Telegram Ads, посевы TGStat, Яндекс Директ и ВК).</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">04</div>
-        <div>
-          <h3>Нейроконтент, ленивые ролики и Trial Reels</h3>
-          <p>Делаю «ленивые ролики», карусели, нарезку эфиров и тестирую хуки через пробный режим Reels (Trial Reels). Ставлю ТЗ нейроконтент-мейкерам и монтажёрам.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">05</div>
-        <div>
-          <h3>Веб-кодинг: лендинги, меню и интерактив</h3>
-          <p>Умею в веб-кодинг: без проблем собираю лендинги, интерактивные меню, тесты и калькуляторы, подключаю BotHelp, ChatPlace и оплаты без ожидания программистов.</p>
-        </div>
-      </div>
-      <div class="ledger-item">
-        <div class="ledger-num">06</div>
-        <div>
-          <h3>Сборка контент-команды и аналитика</h3>
-          <p>Собираю отдел маркетинга (без отдела продаж и CRM), налаживаю приёмку и свожу статистику соцсетей, ботов, Яндекс Метрики и оплат в отчёт.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="rep-wrap rv">
-      <div class="eyebrow">Примеры форматов отчётов для руководителя и клиента (заполняем под ваш проект)</div>
-      <div class="rep-stage" id="rep-stage">
-        <div class="rep-info">
-          <div class="rep-tabs" role="tablist">
-            <button type="button" class="rep-tab on" data-img="img/report-smm.png" data-title="Отчёт SMM-специалиста (формат)" data-desc="Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка." data-b1="Подписчики, чистый прирост, охват и ER%" data-b2="Медиана просмотров по Reels, каруселям и постам" data-b3="Посевы у блогеров, цена заявки и цена записи" data-cap="Образец отчёта SMM-специалиста">Отчёт SMM</button>
-            <button type="button" class="rep-tab" data-img="img/report-marketolog-1.png" data-title="Отчёт маркетолога · Деньги и ROMI" data-desc="Финансовая панель для руководителя: связь рекламного бюджета с кассой и допустимая цена привлечения клиента." data-b1="План/факт по заявкам, новым клиентам и выручке" data-b2="ROMI, ДРР, средний чек и доля повторных покупок" data-b3="Порог окупаемости: сколько можно платить за клиента" data-cap="Образец отчёта маркетолога (финансы и ROMI)">Маркетолог · Деньги</button>
-            <button type="button" class="rep-tab" data-img="img/report-marketolog-2.png" data-title="Отчёт маркетолога · Каналы и воронка" data-desc="Сравнение всех источников трафика и разбор потерь на каждом шаге: от заявки и созвона до оплаты и отказов." data-b1="Заявки, оплаты, выручка и ROMI по каждому каналу (Reels, TG, VK, Директ)" data-b2="Конверсия воронки: заявка → созвон → оплата" data-b3="Разбор причин отказов («почему не купили»)" data-cap="Образец отчёта маркетолога (каналы и причины отказов)">Маркетолог · Каналы</button>
-          </div>
-          <h3 id="rp-title">Отчёт SMM-специалиста (формат)</h3>
-          <p id="rp-desc">Полная картина по контенту и вовлечению за месяц: какие форматы дают подписчиков и во сколько обходится заявка.</p>
-          <ul class="rep-bullets" id="rp-bullets">
-            <li>Подписчики, чистый прирост, охват и ER%</li>
-            <li>Медиана просмотров по Reels, каруселям и постам</li>
-            <li>Посевы у блогеров, цена заявки и цена записи</li>
-          </ul>
-          <button type="button" class="btn btn-primary" id="rp-zoom">Открыть таблицу крупно ↗</button>
-        </div>
-        <div class="rep-screen shot" id="rp-shot" data-cap="Образец отчёта SMM-специалиста">
-          <img id="rp-img" src="img/report-smm.png" alt="Образец формата отчёта SMM и маркетолога">
-        </div>
-      </div>
-    </div>
-
-    <div class="manifest-split rv">
-      <div class="manifest-do">
-        <h3>Принципы работы в проекте</h3>
-        <div class="manifest-row"><b>Сама приношу темы и аудит</b><span>Руководителю не нужно писать ТЗ на каждый пост: делаю аудит, анализирую спрос и приношу готовый план.</span></div>
-        <div class="manifest-row"><b>Веб-кодинг + свои таргетологи</b><span>Лендинги, тесты и интерактивные меню верстаю сама; на платный трафик подключаю проверенных подрядчиков (ТГ Ads, TGStat, Яндекс, ВК) под бюджет.</span></div>
-        <div class="manifest-row"><b>Еженедельные цифры и честные сроки</b><span>Отчитываюсь по охватам, входам в бот и конверсии %. При живой базе заявки идут с 1-2 недели, с нуля нужно 1-3 месяца.</span></div>
-      </div>
-      <div class="manifest-no">
-        <div>
-          <div class="eyebrow" style="color:var(--gold-soft);margin-bottom:6px">Границы без иллюзий</div>
-          <h3>Что я закрываю, а что НЕ внедряю</h3>
-          <p style="margin-top:8px">Отвечаю за маркетинг, контент, автоворонки и поток тёплых заявок. В продажи и настройку CRM за ваш отдел продаж не захожу.</p>
-        </div>
-        <div class="manifest-x">
-          <span class="ok">Команда маркетинга, контент-завод, лендинги, боты и отчёты</span>
-          <span class="ok">Веб-кодинг, лид-магниты, SEO-статьи и связка с таргетологами</span>
-          <span class="no">CRM-системы (amoCRM / Bitrix) не внедряем</span>
-          <span class="no">Скрипты и регламенты отдела продаж не пишем</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec sec-alt" id="skills">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Компетенции и стек</div>
+      <div class="eyebrow">Компетенции и жёсткие границы</div>
       <h2>Что закрываю как стратег, веб-кодер и руководитель</h2>
-      <p>Провожу стратсессии с аудитом, беру роль ведущего контент-маркетолога / архитектора систем, собираю отдел маркетинга и контент-завод (без CRM и скриптов продаж), а на таргет подключаю своих подрядчиков под отдельный бюджет.</p>
+      <p>Провожу стратсессии с аудитом, веду проекты под ключ или собираю команду контент-завода. Отвечаю за трафик, контент и заявки; CRM и отдел продаж не настраиваю.</p>
     </div>
-
     <div class="cap-matrix rv">
       <div class="cap-row">
         <h3>Стратегия, аудит и платный трафик</h3>
@@ -1177,70 +1227,31 @@ p{margin:0;text-wrap:pretty}
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="sec" id="experience">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Опыт и бэкграунд</div>
-      <h2>Почему я говорю языком бизнеса, продаж и конверсий</h2>
-    </div>
-
-    <div class="bio-grid rv">
-      <div class="timeline">
-        <div class="tl-item">
-          <div class="tl-date">20+ лет<br>в бизнесе</div>
-          <div>
-            <h3>Предприниматель, контент-маркетолог, продюсер</h3>
-            <p>Более 20 лет предпринимательского стажа и 6+ лет в контент-маркетинге и онлайн-запусках. С моей помощью с нуля стартовали больше 1 000 экспертов - от упаковки продукта и первых подписчиков до запусков на миллионы рублей.</p>
-          </div>
+    <div class="manifest-split rv">
+      <div class="manifest-do">
+        <h3>Принципы работы в проекте</h3>
+        <div class="manifest-row"><b>Сама приношу темы и аудит</b><span>Руководителю не нужно писать ТЗ на каждый пост: делаю аудит, анализирую спрос и приношу готовый план.</span></div>
+        <div class="manifest-row"><b>Веб-кодинг + свои таргетологи</b><span>Лендинги, тесты и интерактивные меню верстаю сама; на платный трафик подключаю проверенных подрядчиков (ТГ Ads, TGStat, Яндекс, ВК) под бюджет.</span></div>
+        <div class="manifest-row"><b>Еженедельные цифры и честные сроки</b><span>Отчитываюсь по охватам, входам в бот и конверсии %. При живой базе заявки идут с 1-2 недели, с нуля нужно 1-3 месяца.</span></div>
+      </div>
+      <div class="manifest-no">
+        <div>
+          <div class="eyebrow" style="color:var(--gold-soft);margin-bottom:6px">Границы без иллюзий</div>
+          <h3>Что я закрываю, а что НЕ внедряю</h3>
+          <p style="margin-top:8px">Отвечаю за маркетинг, контент, автоворонки и поток тёплых заявок. В продажи и настройку CRM за ваш отдел продаж не захожу.</p>
         </div>
-        <div class="tl-item">
-          <div class="tl-date">Ранее<br>B2B / SaaS</div>
-          <div>
-            <h3>Продажи IT / облачных продуктов и работа с разработкой</h3>
-            <p>Продажи и продвижение SaaS-сервисов для ресторанного бизнеса и систем идентификации Wi-Fi в плотной связке с IT-командами. Свободно понимаю техническую логику воронок, ботов, Метрики и интеграций.</p>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-date">Свой бизнес<br>оффлайн</div>
-          <div>
-            <h3>Управление собственными ресторанами (г. Владимир)</h3>
-            <p>Полное понимание экономики проекта: стоимость привлечения клиента, средний чек, окупаемость и ответственность за реальную выручку в кассе.</p>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-date">Образование<br>2 высших</div>
-          <div>
-            <h3>Юридическое и управление персоналом</h3>
-            <p>Аккуратность с рекламными ограничениями, договорами, проверкой фактов и выстраиванием системной работы команды или подрядчиков.</p>
-          </div>
+        <div class="manifest-x">
+          <span class="ok">Команда маркетинга, контент-завод, лендинги, боты и отчёты</span>
+          <span class="ok">Веб-кодинг, лид-магниты, SEO-статьи и связка с таргетологами</span>
+          <span class="no">CRM-системы (amoCRM / Bitrix) не внедряем</span>
+          <span class="no">Скрипты и регламенты отдела продаж не пишем</span>
         </div>
       </div>
-
-      <aside class="trust-card">
-        <div class="trust-head">
-          <img src="img/elena.jpg" alt="Елена Курскова - ч/б портрет">
-          <div>
-            <h3>Первые 2 недели на новой позиции</h3>
-            <p style="font-size:13px;color:var(--muted)">Что делаю сразу после выхода в проект</p>
-          </div>
-        </div>
-        <ul class="trust-list">
-          <li><b>Дни 1-3 - аудит по фактам:</b> снимаю цифры текущих площадок, воронок, конверсий и аномалий у конкурентов, нахожу главную точку утечки лидов</li>
-          <li><b>Дни 4-7 - система и быстрые тесты:</b> собираю рубрикатор, настраиваю контент-конвейер (ролики / посты / карусели) и первую точку захвата аудитории (кодовое слово / тест / бот)</li>
-          <li><b>Неделя 2 - первые замеры и оптимизация:</b> показываю прозрачный отчёт «охват → переходы → лиды → продажи / % конверсии» и масштабирую то, что дало лучший отклик</li>
-          <li><b>Честность и NDA:</b> не рисую «воздушных» цифр, разделяю факты и гипотезы, строго соблюдаю конфиденциальность клиентов</li>
-        </ul>
-        <div class="trust-note">
-          <b>Готова к созвону или тестовому:</b> могу уже на первой встрече показать, где теряются заявки в текущей контент-воронке.
-        </div>
-      </aside>
     </div>
+
   </div>
 </section>
-
 <section class="sec" id="contact">
   <div class="wrap">
     <div class="contact-box rv">
